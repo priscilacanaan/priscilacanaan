@@ -49,7 +49,7 @@ function setLang(l) {
   document.querySelectorAll('[data-ph]').forEach(el => { const k = el.dataset.ph; el.placeholder = (l === 'pt' || !d[k]) ? srcTxt.get(el) : d[k]; });
   document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('is-on', b.dataset.lang === l));
   document.documentElement.lang = l === 'pt' ? 'pt-BR' : l;
-  document.title = l === 'pt' ? 'Priscila Canaan — Automações com IA, websites e mídia' : l === 'en' ? 'Priscila Canaan — AI automation, websites and media' : 'Priscila Canaan — Automatización con IA, sitios web y medios';
+  document.title = l === 'pt' ? 'Household AI — Portfólio' : l === 'en' ? 'Household AI — Portfólio' : 'Household AI — Portfólio';
   try { localStorage.setItem('pc-lang', l); } catch (e) {}
 }
 document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));

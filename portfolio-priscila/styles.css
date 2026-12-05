@@ -196,3 +196,5 @@ section{padding:7rem 6vw;position:relative;z-index:1}
 .capa-dyn:hover .thumb::after{transform:translateX(120%)}
 
 .logo img{height:52px;width:auto;display:block;border-radius:6px}
+
+.foot-logo{height:70px;width:auto;display:block;margin:0 auto 1.2rem;border-radius:8px}

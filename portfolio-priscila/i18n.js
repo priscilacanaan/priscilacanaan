@@ -20,7 +20,7 @@ tg_bf:"Website · Gym",d_bf:"Gym website with plans, class schedule and booking 
 tg_mano:"Website · Psychology",d_mano:"Psychologist's website with services, neuropsychological assessment and contact.",
 tg_dbt:"Website · Course",d_dbt:"Website for a DBT skills training course, with a green and pink identity.",
 tg_ana:"Website · Philosophy and AI",d_ana:"Website for the resident philosopher of the AI Collective, in Portuguese, English and French.",
-tg_exp:"Project · Ideas",d_exp:"[Project description: to be confirmed with Priscila.]",
+tg_exp:"Project · Ideas",d_exp:"[Project description: to be confirmed.]",
 note:"The projects are in presentation version. Contact details and each client's text are confirmed before publishing.",
 k_sobre:"About",t_sobre:"Technology with <em>a human face.</em>",
 p_sobre1:"I work on what makes a difference in your business day to day: automating what is repetitive, building a digital presence that converts and telling your story with quality.",
@@ -30,7 +30,7 @@ k_cont:"Contact",t_cont:"Let's build <em>something together?</em>",p_cont:"Tell 
 l_mail:"E-mail",f_name:"Your name",f_mail:"E-mail",f_msg:"Tell me a bit about the project",
 o_0:"What do you need?",o_1:"AI automation",o_2:"Website",o_3:"Media and content",o_4:"More than one front",
 f_btn:"Send →",f_ok:"Received! I'll reply soon.",
-foot:"© 2026 Priscila Canaan · AI automation, websites and media studio",fl_priv:"Privacy",fl_terms:"Terms of Use",fl_top:"Top ↑"
+foot:"© 2026 Household AI",fl_priv:"Privacy",fl_terms:"Terms of Use",fl_top:"Top ↑"
 },
 es:{
 n_serv:"Servicios",k_mini:"Mini apps",t_mini:"Herramientas <em>para probar.</em>",p_mini:"Cuatro mini apps creados para uso directo: ábrelos en su propio sitio o úsalos aquí mismo.",n_port:"Portafolio",n_sobre:"Sobre mí",n_cont:"Contacto",n_btn:"Hablemos",
@@ -52,7 +52,7 @@ tg_bf:"Sitio web · Gimnasio",d_bf:"Sitio de gimnasio con planes, horario de cla
 tg_mano:"Sitio web · Psicología",d_mano:"Sitio de psicóloga con atención, evaluación neuropsicológica y contacto.",
 tg_dbt:"Sitio web · Curso",d_dbt:"Sitio de un curso de entrenamiento de habilidades DBT, con identidad en verde y rosa.",
 tg_ana:"Sitio web · Filosofía e IA",d_ana:"Sitio de la filósofa residente del AI Collective, en portugués, inglés y francés.",
-tg_exp:"Proyecto · Ideas",d_exp:"[Descripción del proyecto: confirmar con Priscila.]",
+tg_exp:"Proyecto · Ideas",d_exp:"[Descripción del proyecto: confirmar.]",
 note:"Los proyectos están en versión de presentación. Los datos de contacto y los textos de cada cliente se confirman antes de publicar.",
 k_sobre:"Sobre mí",t_sobre:"Tecnología con <em>rostro humano.</em>",
 p_sobre1:"Trabajo en lo que marca la diferencia en el día a día de tu negocio: automatizar lo repetitivo, crear una presencia digital que convierta y contar tu historia con calidad.",
@@ -62,5 +62,5 @@ k_cont:"Contacto",t_cont:"¿Creamos <em>algo juntas?</em>",p_cont:"Cuéntame sob
 l_mail:"Correo",f_name:"Tu nombre",f_mail:"Correo",f_msg:"Cuéntame un poco sobre el proyecto",
 o_0:"¿Qué necesitas?",o_1:"Automatización con IA",o_2:"Sitio web",o_3:"Medios y contenido",o_4:"Más de un frente",
 f_btn:"Enviar →",f_ok:"¡Recibido! Te respondo pronto.",
-foot:"© 2026 Priscila Canaan · Estudio de automatización con IA, sitios web y medios",fl_priv:"Privacidad",fl_terms:"Términos de uso",fl_top:"Arriba ↑"
+foot:"© 2026 Household AI",fl_priv:"Privacidad",fl_terms:"Términos de uso",fl_top:"Arriba ↑"
 }};
