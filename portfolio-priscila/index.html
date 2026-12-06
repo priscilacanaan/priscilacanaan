@@ -244,13 +244,13 @@
       </ul>
     </div>
     <form class="form" id="form">
-      <input type="text" placeholder="Seu nome" data-ph="f_name" required />
-      <input type="email" placeholder="E-mail" data-ph="f_mail" required />
+      <label><span>Nome</span><input type="text" placeholder="Seu nome" data-ph="f_name" required /></label>
+      <label><span>E-mail</span><input type="email" placeholder="E-mail" data-ph="f_mail" required /></label>
       <select required>
         <option value="" data-i="o_0">O que você precisa?</option>
         <option data-i="o_1">Automação com IA</option><option data-i="o_2">Website</option><option data-i="o_3">Mídia e conteúdo</option><option data-i="o_4">Mais de uma frente</option>
       </select>
-      <textarea rows="3" placeholder="Conte um pouco sobre o projeto" data-ph="f_msg"></textarea>
+      <label><span>Mensagem</span><textarea rows="3" placeholder="Conte um pouco sobre o projeto" data-ph="f_msg"></textarea></label>
       <button class="btn" type="submit" data-i="f_btn">Enviar →</button>
       <p class="ok" data-i="f_ok">Recebido! Respondo em breve.</p>
     </form>
