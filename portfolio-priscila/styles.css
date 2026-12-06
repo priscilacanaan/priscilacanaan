@@ -200,3 +200,23 @@ section{padding:7rem 6vw;position:relative;z-index:1}
 .foot-logo{height:70px;width:auto;display:block;margin:0 auto 1.2rem;border-radius:8px}
 
 .foot-logo{height:130px;width:auto;margin:0 auto 1.4rem}
+
+/* ===== tasteskill: sem legenda sob a imagem; hover 2px e zoom 1.03 ===== */
+.card{position:relative;transition:transform .5s var(--ease),border-color .4s,box-shadow .5s}
+.card:hover{transform:translateY(-2px)}
+.thumb{position:relative}
+.card:hover .thumb img,.card:focus-visible .thumb img{transform:scale(1.03)}
+.capa-dyn:hover .thumb img{transform:scale(1.03) translateY(-1%);filter:saturate(1.1)}
+.info{position:absolute;inset:0;padding:0;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(180deg,rgba(8,8,14,0) 25%,rgba(8,8,14,.9));opacity:0;transition:opacity .45s var(--ease);pointer-events:none}
+.card:hover .info,.card:focus-visible .info{opacity:1}
+.info h3,.info p,.info .tag{padding-left:1.4rem;padding-right:1.4rem}
+.info h3{margin-top:0;padding-bottom:.2rem}
+.info p{padding-bottom:1.4rem}
+.info .tag{margin-top:auto;padding-top:1.4rem;color:#fff}
+.grid .destaque{position:relative}
+.grid .destaque .info{position:absolute;inset:0;padding:0;justify-content:flex-end}
+.grid .destaque .info h3{font-size:2.2rem}
+@media(hover:none){.info{opacity:1;background:linear-gradient(180deg,rgba(8,8,14,0) 35%,rgba(8,8,14,.9))}}
+@media(prefers-reduced-motion:reduce){.card,.card:hover,.thumb img,.card:hover .thumb img{transition:none;transform:none}}
+
+html{overflow-x:hidden}
