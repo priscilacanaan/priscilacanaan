@@ -227,3 +227,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 /* rótulos visíveis do formulário */
 .form label{display:grid;gap:.4rem;font-size:.82rem;color:var(--mut);letter-spacing:.02em}
 .form label span{font-weight:600;color:var(--paper)}
+
+/* ===== margens iguais e alturas: uma margem lateral (6vw), seções de uma a duas telas ===== */
+.marquee{margin:0 6vw;border-radius:14px}
+.stats{margin:0 6vw;max-width:none}
+.contato-card{max-width:none;width:100%}
+.portfolio-2{padding-top:3rem}
+
+/* seções de conteúdo: pelo menos uma tela, conteúdo centralizado */
+#servicos,#sobre,#miniapps,#contato{min-height:100vh;display:flex;flex-direction:column;justify-content:center}
