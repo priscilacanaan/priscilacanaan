@@ -264,7 +264,7 @@ a,button,.card,.btn,.svc,.stat{cursor:pointer}
 @keyframes spinOrb{to{transform:rotate(360deg)}}
 .morph-stage{position:absolute;inset:0;border-radius:88px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.01));backdrop-filter:blur(14px);display:flex;flex-direction:column;justify-content:center;align-items:stretch;padding:1.6rem;overflow:hidden;box-shadow:0 40px 80px -40px rgba(124,92,255,.5)}
 .morph-words{position:relative;width:100%;flex:1;display:grid;place-items:center;min-height:0}
-.mw{grid-area:1/1;width:100%;height:100%;object-fit:cover;border-radius:56px;box-shadow:0 20px 40px -24px rgba(0,0,0,.6);opacity:0;filter:blur(12px);transform:translateY(18px) scale(.96);transition:opacity .6s var(--ease),filter .6s var(--ease),transform .6s var(--ease)}
+.mw{grid-area:1/1;width:100%;height:100%;object-fit:contain;border-radius:36px;box-shadow:0 20px 40px -24px rgba(0,0,0,.6);opacity:0;filter:blur(12px);transform:translateY(18px) scale(.96);transition:opacity .6s var(--ease),filter .6s var(--ease),transform .6s var(--ease)}
 .mw.on{opacity:1;filter:blur(0);transform:none}
 .morph-bar{width:100%;height:3px;background:var(--line);border-radius:3px;margin-top:1.4rem;overflow:hidden}
 .morph-bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--violet),var(--teal));animation:fillBar 2.4s linear infinite}
@@ -277,6 +277,8 @@ a,button,.card,.btn,.svc,.stat{cursor:pointer}
 
 .morph-stage{padding:2.2rem}
 .morph-bar{border-radius:99px}
+
+.morph-words{background:transparent}
 
 </style>
 </head>
