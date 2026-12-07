@@ -249,6 +249,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 /* seções de conteúdo: pelo menos uma tela, conteúdo centralizado */
 #servicos,#sobre,#miniapps,#contato{min-height:100vh;display:flex;flex-direction:column;justify-content:center}
 
+.sistemas{background:var(--ink2)}
+.sistemas .thumb-ph{aspect-ratio:900/563;display:grid;place-items:center}
+.sistemas .thumb-ph span{font-family:var(--display);font-weight:700;font-size:1.6rem;color:#fff}
+
 </style>
 </head>
 <body>
@@ -437,29 +441,37 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   <p class="note reveal" data-i="note">Os projetos estão em versão de apresentação. Os dados de contato e os textos de cada cliente são confirmados antes da publicação.</p>
 </section>
 
-<section id="miniapps" class="miniapps">
-  <div class="head reveal">
-    <p class="kicker" data-i="k_mini">Mini apps</p>
-    <h2 data-i="t_mini">Ferramentas <em>para testar.</em></h2>
-    <p class="lead" data-i="p_mini">Quatro mini apps criados para uso direto: abra no próprio site ou use aqui mesmo.</p>
-  </div>
-  <div class="app-grid">
-    <article class="app-card reveal">
-      <div class="app-frame app-ph"><img src="fotos/apps/discpro.png" alt="Print do mini app DISC Pro" loading="lazy" onerror="this.remove()" /><div class="app-ph-txt"><span>DISC Pro</span></div></div>
-      <div class="app-info"><span class="tag">Perfil</span><h3>DISC Pro</h3><p>Perfil comportamental DISC</p><a class="app-open" href="https://sites.google.com/view/discpro/in%C3%ADcio" target="_blank" rel="noopener">Abrir mini app ↗</a></div>
-    </article>
-    <article class="app-card reveal">
-      <div class="app-frame app-ph"><img src="fotos/apps/organization-360.png" alt="Print do mini app Organization 360" loading="lazy" onerror="this.remove()" /><div class="app-ph-txt"><span>Organization 360</span></div></div>
-      <div class="app-info"><span class="tag">Diagnóstico</span><h3>Organization 360</h3><p>Diagnóstico organizacional 360</p><a class="app-open" href="https://sites.google.com/view/organization-360/in%C3%ADcio" target="_blank" rel="noopener">Abrir mini app ↗</a></div>
-    </article>
-    <article class="app-card reveal">
-      <div class="app-frame app-ph"><img src="fotos/apps/d-lgpd-psi.png" alt="Print do mini app D-LGPD Psi" loading="lazy" onerror="this.remove()" /><div class="app-ph-txt"><span>D-LGPD Psi</span></div></div>
-      <div class="app-info"><span class="tag">LGPD</span><h3>D-LGPD Psi</h3><p>LGPD para psicólogos</p><a class="app-open" href="https://sites.google.com/view/d-lgpd-psi/in%C3%ADcio" target="_blank" rel="noopener">Abrir mini app ↗</a></div>
-    </article>
-    <article class="app-card reveal">
-      <div class="app-frame app-ph"><img src="fotos/apps/compreendendoseufilho.png" alt="Print do mini app Compreendendo seu filho" loading="lazy" onerror="this.remove()" /><div class="app-ph-txt"><span>Compreendendo seu filho</span></div></div>
-      <div class="app-info"><span class="tag">Orientação</span><h3>Compreendendo seu filho</h3><p>Orientação para pais</p><a class="app-open" href="https://sites.google.com/view/compreendendoseufilho/in%C3%ADcio" target="_blank" rel="noopener">Abrir mini app ↗</a></div>
-    </article>
+<section id="sistemas" class="sistemas">
+  <div class="head reveal"><p class="kicker">Sistemas e apps</p><h2>Ferramentas <em>que funcionam.</em></h2></div>
+  <div class="grid">
+    <a class="card reveal" data-cat="apps" href="https://raw.githack.com/priscilacanaan/priscilacanaan/e804e1e/sistema-psi/preview.html" target="_blank" rel="noopener">
+      <div class="thumb thumb-ph"><span>Sistema Psi</span></div>
+      <div class="info"><span class="tag">Sistema · Psicologia</span><h3>Sistema Psi</h3><p>Hub de pessoas para psicólogos: cadastro, agenda e histórico em um só lugar.</p></div>
+    </a>
+    <a class="card reveal" data-cat="apps" href="https://raw.githack.com/priscilacanaan/priscilacanaan/ba4ce74/provador-fit/preview.html" target="_blank" rel="noopener">
+      <div class="thumb thumb-ph"><span>Provador Fit</span></div>
+      <div class="info"><span class="tag">App · Moda</span><h3>Provador Fit</h3><p>Provador virtual: envie sua foto e veja a peça em você.</p></div>
+    </a>
+    <a class="card reveal" data-cat="apps" href="https://claude.ai/artifact/JbWjj2aogRKr7sEqx5cbCg" target="_blank" rel="noopener">
+      <div class="thumb"><img src="fotos/app-calculadora.jpg" alt="Calculadora de custos Receitas Essência" loading="lazy" /></div>
+      <div class="info"><span class="tag">App · Calculadora</span><h3>Calculadora de custos</h3><p>Calcule o custo de cada receita de cosméticos a partir dos ingredientes.</p></div>
+    </a>
+    <a class="card reveal" data-cat="apps" href="https://sites.google.com/view/discpro/in%C3%ADcio" target="_blank" rel="noopener">
+      <div class="thumb"><img src="fotos/apps/discpro.png" alt="DISC Pro" loading="lazy" /></div>
+      <div class="info"><span class="tag">Mini app · Perfil</span><h3>DISC Pro</h3><p>Perfil comportamental DISC.</p></div>
+    </a>
+    <a class="card reveal" data-cat="apps" href="https://sites.google.com/view/organization-360/in%C3%ADcio" target="_blank" rel="noopener">
+      <div class="thumb"><img src="fotos/apps/organization-360.png" alt="Organization 360" loading="lazy" /></div>
+      <div class="info"><span class="tag">Mini app · Diagnóstico</span><h3>Organization 360</h3><p>Diagnóstico organizacional 360.</p></div>
+    </a>
+    <a class="card reveal" data-cat="apps" href="https://sites.google.com/view/d-lgpd-psi/in%C3%ADcio" target="_blank" rel="noopener">
+      <div class="thumb"><img src="fotos/apps/d-lgpd-psi.png" alt="D-LGPD Psi" loading="lazy" /></div>
+      <div class="info"><span class="tag">Mini app · LGPD</span><h3>D-LGPD Psi</h3><p>LGPD para psicólogos.</p></div>
+    </a>
+    <a class="card reveal" data-cat="apps" href="https://sites.google.com/view/compreendendoseufilho/in%C3%ADcio" target="_blank" rel="noopener">
+      <div class="thumb"><img src="fotos/apps/compreendendoseufilho.png" alt="Compreendendo seu filho" loading="lazy" /></div>
+      <div class="info"><span class="tag">Mini app · Orientação</span><h3>Compreendendo seu filho</h3><p>Orientação para pais.</p></div>
+    </a>
   </div>
 </section>
 

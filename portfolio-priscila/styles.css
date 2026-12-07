@@ -236,3 +236,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 
 /* seções de conteúdo: pelo menos uma tela, conteúdo centralizado */
 #servicos,#sobre,#miniapps,#contato{min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+
+.sistemas{background:var(--ink2)}
+.sistemas .thumb-ph{aspect-ratio:900/563;display:grid;place-items:center}
+.sistemas .thumb-ph span{font-family:var(--display);font-weight:700;font-size:1.6rem;color:#fff}
