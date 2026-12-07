@@ -56,3 +56,18 @@ document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click
 let savedL = null; try { savedL = localStorage.getItem('pc-lang'); } catch (e) {}
 const navL = (navigator.language || 'pt').slice(0, 2);
 setLang(new URLSearchParams(location.search).get('lang') || savedL || (['en', 'es'].includes(navL) ? navL : 'pt'));
+
+/* palco do topo: troca as palavras em sequência */
+(function(){
+  const words = document.querySelectorAll('.mw'); if (!words.length) return;
+  const count = document.querySelector('.mc');
+  const bar = document.querySelector('.morph-bar span');
+  let i = 0;
+  const show = n => {
+    words.forEach((w, k) => w.classList.toggle('on', k === n));
+    if (count) count.textContent = String(n + 1).padStart(2, '0');
+    if (bar) { bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = ''; }
+  };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  setInterval(() => { i = (i + 1) % words.length; show(i); }, 2400);
+})();
