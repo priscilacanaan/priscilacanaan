@@ -75,7 +75,7 @@ section{padding:7rem 6vw;position:relative;z-index:1}
 .stat span{font-size:.9rem;color:var(--mut)}
 
 /* services */
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
 @media(max-width:900px){.svc-grid{grid-template-columns:1fr}}
 .svc{background:var(--ink2);border:1px solid var(--line);border-radius:24px;padding:2.2rem;position:relative;overflow:hidden;transition:transform .5s var(--ease),border-color .4s}
 .svc::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,0%),rgba(0,194,168,.18),transparent 50%);opacity:0;transition:opacity .4s}
@@ -240,3 +240,5 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .sistemas{background:var(--ink2)}
 .sistemas .thumb-ph{aspect-ratio:900/563;display:grid;place-items:center}
 .sistemas .thumb-ph span{font-family:var(--display);font-weight:700;font-size:1.6rem;color:#fff}
+
+@media(max-width:900px){.svc-grid{grid-template-columns:1fr}}
