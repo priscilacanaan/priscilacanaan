@@ -65,7 +65,6 @@ setLang(new URLSearchParams(location.search).get('lang') || savedL || (['en', 'e
   let i = 0;
   const show = n => {
     words.forEach((w, k) => w.classList.toggle('on', k === n));
-    if (count) count.textContent = String(n + 1).padStart(2, '0');
     if (bar) { bar.style.animation = 'none'; void bar.offsetWidth; bar.style.animation = ''; }
   };
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
