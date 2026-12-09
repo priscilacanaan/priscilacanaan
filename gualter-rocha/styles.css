@@ -1,0 +1,31 @@
+:root{--ink:#14161b;--paper:#f7f6f2;--accent:#1f6f5c;--mut:#5d6470;--line:#e2e0d8;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:inherit}
+section{padding:5.5rem 6vw}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:1rem 6vw;background:rgba(247,246,242,.94);backdrop-filter:blur(8px)}
+.nav nav{display:flex;gap:1.6rem;font-size:.92rem}
+.logo{font-weight:700;text-decoration:none}
+.kicker{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:1rem}
+h1{font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.06;max-width:900px;margin-bottom:1.4rem}
+h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:2rem}
+.lead{font-size:1.1rem;color:var(--mut);max-width:620px;margin-bottom:2.2rem}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;padding-top:8rem}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--accent);color:#fff;font-weight:600;padding:1rem 1.6rem;border-radius:999px;text-decoration:none;transition:transform .3s var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn-sm{padding:.6rem 1.1rem;font-size:.9rem}
+.cta{display:flex;gap:1rem;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.nav nav{display:none}}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:2rem;transition:transform .4s var(--ease)}
+.card:hover{transform:translateY(-3px)}
+.card p{color:var(--mut)}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.4rem;margin-bottom:.8rem}
+summary{font-weight:600;cursor:pointer}
+details p{margin-top:.6rem;color:var(--mut)}
+.contato{background:var(--ink);color:var(--paper)}
+.contato p{color:#c9ccd3;margin-bottom:2rem}
+footer{display:flex;justify-content:space-between;padding:2rem 6vw;color:var(--mut);font-size:.9rem;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
