@@ -29,3 +29,37 @@ details p{margin-top:.6rem;color:var(--mut)}
 .contato p{color:#c9ccd3;margin-bottom:2rem}
 footer{display:flex;justify-content:space-between;padding:2rem 6vw;color:var(--mut);font-size:.9rem;border-top:1px solid var(--line)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* hero: folhas de trabalho de consultoria se organizando */
+.hero{position:relative;overflow:hidden}
+.desk{position:absolute;right:6vw;top:50%;transform:translateY(-50%);width:min(460px,40vw);height:min(420px,36vw);pointer-events:none}
+.sheet{position:absolute;width:62%;aspect-ratio:3/4;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 26px 50px -30px rgba(20,22,27,.35);padding:1.1rem;display:grid;gap:.5rem;align-content:start;animation:drift 8s ease-in-out infinite}
+.sheet b{font-size:.78rem;letter-spacing:.06em;color:var(--accent);text-transform:uppercase}
+.sheet i{display:block;height:6px;border-radius:3px;background:var(--line)}
+.sheet i.short{width:60%}
+.s1{left:0;top:6%;transform:rotate(-7deg);animation-delay:0s}
+.s2{left:22%;top:0;transform:rotate(3deg);animation-delay:-2s}
+.s3{left:40%;top:30%;transform:rotate(-2deg);animation-delay:-4s}
+.s4{left:8%;top:48%;transform:rotate(5deg);animation-delay:-6s}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}50%{transform:translateY(-12px) rotate(var(--r,0deg))}}
+.bars{display:flex;align-items:flex-end;gap:6px;height:70px;margin-top:.4rem}
+.bars span{flex:1;background:var(--accent);border-radius:4px 4px 0 0;animation:grow 4s ease-in-out infinite}
+.bars span:nth-child(1){height:40%}.bars span:nth-child(2){height:75%;animation-delay:.6s}.bars span:nth-child(3){height:55%;animation-delay:1.2s}
+@keyframes grow{0%,100%{transform:scaleY(.8)}50%{transform:scaleY(1)}}
+.org{display:grid;justify-items:center;gap:6px;margin-top:.4rem}
+.org span{width:42%;height:14px;border-radius:4px;background:var(--accent)}
+.org em{width:30%;height:10px;border-radius:4px;background:var(--line);font-style:normal}
+.org em:nth-child(2){width:80%}
+.ln{fill:none;stroke:var(--accent);stroke-width:3;stroke-dasharray:260;stroke-dashoffset:260;animation:draw 5s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:260}60%,100%{stroke-dashoffset:0}}
+.sheet svg{width:100%;height:auto;margin-top:.4rem}
+.tick{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;margin-top:.6rem;animation:pop 4s ease-in-out infinite}
+@keyframes pop{0%,60%,100%{transform:scale(.9);opacity:.6}30%{transform:scale(1.1);opacity:1}}
+@media(max-width:900px){.desk{position:relative;right:auto;top:auto;transform:none;width:100%;height:320px;margin-top:2.5rem}}
+@media(prefers-reduced-motion:reduce){.sheet,.bars span,.ln,.tick{animation:none}.ln{stroke-dashoffset:0}}
+
+.hero h1{max-width:52vw}
+.s2{left:30%}
+.s3{left:46%;top:34%}
+.s4{left:4%;top:52%}
+@media(max-width:900px){.hero h1{max-width:none}}
