@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#F0C832" />
+<title>Alma Musical — Instrumentos e acessórios musicais</title>
+<meta name="description" content="Alma Musical: instrumentos, acessórios e tudo para quem faz música." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{--y:#F0C832;--y2:#E0B21A;--brown:#5C3D1E;--ink:#2B1D0E;--cream:#FFF9E8;--mut:#7A5E3A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:Montserrat,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+section{padding:6rem 6vw;position:relative}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:.8rem 6vw;background:rgba(255,249,232,.92);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(92,61,30,.12)}
+.nav img{height:54px;width:auto}
+.nav .links{display:flex;gap:1.8rem;font-weight:600;font-size:.9rem;color:var(--brown)}
+.nav .links a:hover{color:var(--y2)}
+@media(max-width:860px){.nav .links{display:none}}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--brown);color:var(--y);font-weight:700;padding:1rem 1.7rem;border-radius:999px;transition:transform .3s,background .3s}
+.btn:hover{transform:translateY(-3px);background:var(--ink)}
+.btn-line{background:transparent;color:var(--brown);box-shadow:inset 0 0 0 2px var(--brown)}
+.btn-line:hover{background:var(--brown);color:var(--y)}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding-top:9rem;background:radial-gradient(circle at 80% 30%,#FBE58A,var(--cream) 60%)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+.kicker{font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--y2);margin-bottom:1rem}
+h1{font-size:clamp(2.6rem,5.4vw,4.6rem);line-height:1.05;font-weight:300;color:var(--brown)}
+h1 b{font-weight:700;color:var(--ink)}
+.lead{margin:1.6rem 0 2.2rem;color:var(--mut);font-size:1.05rem;max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:1rem}
+.hero-art{justify-self:center;width:min(460px,84vw);border-radius:48px;background:var(--y);padding:2.4rem;box-shadow:0 40px 80px -40px rgba(92,61,30,.5);transition:transform .8s}
+.hero-art:hover{transform:rotate(-1deg) scale(1.02)}
+.hero-art img{width:100%;height:auto;display:block}
+.band{background:var(--brown);color:var(--y);padding:1rem 0;overflow:hidden;transform:rotate(-1deg) scale(1.02)}
+.track{display:flex;width:max-content;animation:tk 28s linear infinite;font-weight:700;font-size:1.2rem;letter-spacing:.14em;text-transform:uppercase;gap:1.6rem}
+.track i{font-style:normal;color:#fff}
+@keyframes tk{to{transform:translateX(-50%)}}
+.head{margin-bottom:3rem;max-width:760px}
+h2{font-size:clamp(2rem,4vw,3.2rem);font-weight:300;color:var(--brown);line-height:1.1}
+h2 b{font-weight:700;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:32px;padding:2.2rem;box-shadow:0 20px 40px -30px rgba(92,61,30,.45);transition:transform .4s,box-shadow .4s}
+.card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -28px rgba(92,61,30,.55)}
+.card .n{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--y);color:var(--brown);font-weight:700;margin-bottom:1rem}
+.card h3{font-size:1.25rem;color:var(--brown);margin-bottom:.4rem}
+.card p{color:var(--mut)}
+.ph{width:100%;aspect-ratio:4/3;border-radius:28px;background:linear-gradient(135deg,#F7DE72,#E9B92B);display:grid;place-items:center;color:var(--brown);font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.visit{background:var(--y)}
+.visit .box{display:grid;grid-template-columns:1fr 1fr;gap:3rem;max-width:1100px;margin:auto;align-items:center}
+@media(max-width:860px){.visit .box{grid-template-columns:1fr}}
+.visit h2 b{color:var(--brown)}
+.info{list-style:none;display:grid;gap:1rem;margin-top:1.6rem;font-weight:600;color:var(--brown)}
+.info small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.footer{background:var(--brown);color:var(--y);padding:2.6rem 6vw;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;font-size:.9rem}
+.footer img{height:70px;width:auto;background:var(--y);border-radius:16px;padding:.4rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a href="#topo"><img src="logo/logo-alma-musical.png" alt="Alma Musical" /></a>
+  <nav class="links"><a href="#instrumentos">Instrumentos</a><a href="#servicos">Serviços</a><a href="#visite">Visite</a></nav>
+  <a class="btn" href="#visite">Fale com a gente →</a>
+</header>
+
+<main id="topo">
+
+<section class="hero">
+  <div>
+    <p class="kicker">Instrumentos e acessórios</p>
+    <h1>Música que <b>começa aqui.</b></h1>
+    <p class="lead">Instrumentos, acessórios e orientação para quem está começando e para quem já toca há anos. Venha escolher o seu.</p>
+    <div class="cta">
+      <a class="btn" href="#instrumentos">Ver instrumentos →</a>
+      <a class="btn btn-line" href="#visite">Onde fica</a>
+    </div>
+  </div>
+  <div class="hero-art"><img src="logo/logo-alma-musical.png" alt="Logo Alma Musical com bateria" /></div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="track"><span>Violões</span><i>●</i><span>Guitarras</span><i>●</i><span>Teclados</span><i>●</i><span>Baterias</span><i>●</i><span>Acessórios</span><i>●</i><span>Áudio</span><i>●</i><span>Violões</span><i>●</i><span>Guitarras</span><i>●</i><span>Teclados</span><i>●</i><span>Baterias</span><i>●</i><span>Acessórios</span><i>●</i><span>Áudio</span><i>●</i></div></div>
+
+<section id="instrumentos">
+  <div class="head"><p class="kicker">Instrumentos</p><h2>Para cada <b>som</b> um instrumento.</h2></div>
+  <div class="grid">
+    <article class="card"><span class="n">01</span><h3>Cordas</h3><p>Violões, guitarras, baixos e cordas para todos os níveis.</p></article>
+    <article class="card"><span class="n">02</span><h3>Teclas</h3><p>Teclados e pianos digitais para estudo e apresentação.</p></article>
+    <article class="card"><span class="n">03</span><h3>Percussão</h3><p>Baterias, pratos, baquetas e percussão para ritmo.</p></article>
+  </div>
+</section>
+
+<section id="servicos" style="background:#fff">
+  <div class="head"><p class="kicker">Serviços</p><h2>Mais que vender, <b>cuidar do seu som.</b></h2></div>
+  <div class="grid">
+    <article class="card"><span class="n">01</span><h3>Acessórios</h3><p>Cordas, palhetas, afinadores, capas e cabos.</p></article>
+    <article class="card"><span class="n">02</span><h3>Áudio e iluminação</h3><p>Equipamentos para palco, estúdio e eventos.</p></article>
+    <article class="card"><span class="n">03</span><h3>Orientação</h3><p>Ajuda para escolher o instrumento certo para o seu momento.</p></article>
+  </div>
+</section>
+
+<section id="visite" class="visit">
+  <div class="box">
+    <div>
+      <p class="kicker" style="color:var(--brown)">Visite a loja</p>
+      <h2>Venha <b>conhecer.</b></h2>
+      <ul class="info">
+        <li><small>Endereço</small>[endereço da loja Alma Musical]</li>
+        <li><small>Horário</small>[horário de funcionamento]</li>
+        <li><small>WhatsApp</small>[número de WhatsApp]</li>
+        <li><small>Instagram</small>[@perfil]</li>
+      </ul>
+    </div>
+    <div class="ph">Foto da loja</div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <img src="logo/logo-alma-musical.png" alt="Alma Musical" />
+  <span>© 2026 Alma Musical · Todos os direitos reservados</span>
+</footer>
+</body>
+</html>
