@@ -29,6 +29,21 @@
       <div class="sheet s4"><b>Plano de ação</b><i></i><i class="short"></i><i></i><span class="tick">✓</span></div>
     </div>
   </section>
+<section id="modelo" class="modelo">
+  <div class="head reveal"><p class="kicker">Modelo de negócio</p><h2>Como a Evolucionar <em>gera valor.</em></h2><p class="lead">Rascunho para revisão: [textos a confirmar com o Gualter].</p></div>
+  <div class="bmc">
+<div class="bmc-b c-part reveal"><span class="bmc-t">Parcerias-chave</span><p>Organizações parceiras e instituições de pesquisa [a confirmar]</p></div>
+<div class="bmc-b c-act reveal"><span class="bmc-t">Atividades-chave</span><p>Diagnóstico, consultoria, treinamento e pesquisa de mercado</p></div>
+<div class="bmc-b c-res reveal"><span class="bmc-t">Recursos-chave</span><p>Metodologia própria e equipe especializada</p></div>
+<div class="bmc-b c-val reveal"><span class="bmc-t">Proposta de valor</span><p>Gestão organizacional com método e resultados mensuráveis</p></div>
+<div class="bmc-b c-rel reveal"><span class="bmc-t">Relacionamento</span><p>Acompanhamento próximo a cada projeto</p></div>
+<div class="bmc-b c-chan reveal"><span class="bmc-t">Canais</span><p>Atendimento direto, site e redes profissionais</p></div>
+<div class="bmc-b c-seg reveal"><span class="bmc-t">Segmentos de clientes</span><p>Empresas que querem crescer com organização [a confirmar]</p></div>
+<div class="bmc-b c-cost reveal"><span class="bmc-t">Estrutura de custos</span><p>Equipe, pesquisa e desenvolvimento de conteúdo [a confirmar]</p></div>
+<div class="bmc-b c-rev reveal"><span class="bmc-t">Fontes de receita</span><p>Consultorias, educação corporativa e estudos de mercado</p></div>
+  </div>
+</section>
+
   <section id="quem">
     <h2>Quem somos</h2>
     <p class="lead">A Evolucionar atua em gestão organizacional, com Gualter Rocha à frente dos projetos. [Resumo de experiência e formação a confirmar.]</p>
@@ -62,5 +77,9 @@
   </section>
 </main>
 <footer><span>© 2026 Evolucionar Consultoria</span><a href="blog/">Blog</a></footer>
+<script>
+const bmcIO = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; e.target.querySelectorAll(".bmc-b").forEach((b,i)=>setTimeout(()=>b.classList.add("in"),i*120)); bmcIO.unobserve(e.target); }), { threshold: .2 });
+const bmcEl = document.querySelector(".bmc"); if (bmcEl) bmcIO.observe(bmcEl);
+</script>
 </body>
 </html>
