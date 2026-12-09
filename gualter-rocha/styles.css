@@ -151,3 +151,20 @@ footer{display:flex;justify-content:space-between;padding:2rem 6vw;color:var(--m
 .feat-art.a3{background:linear-gradient(135deg,#3b6b48,#1d3d28)}
 @keyframes float{50%{transform:translateY(-12px)}}
 @media(prefers-reduced-motion:reduce){.feat-art span{animation:none}}
+
+/* diagnóstico: radar interativo */
+.diag{background:var(--paper)}
+.diag-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;max-width:1180px;margin:auto}
+@media(max-width:900px){.diag-grid{grid-template-columns:1fr}}
+.sliders{display:grid;gap:.9rem;margin:1.6rem 0 2rem}
+.sl{display:grid;grid-template-columns:110px 1fr 40px;align-items:center;gap:.8rem;font-size:.92rem}
+.sl input{width:100%;accent-color:var(--accent)}
+.sl b{color:var(--accent);text-align:right}
+.radar{background:#fff;border:1px solid var(--line);border-radius:28px;padding:1.6rem;text-align:center}
+.radar svg{width:100%;max-width:420px;height:auto}
+.ring{fill:none;stroke:var(--line);stroke-width:1}
+.spoke{stroke:var(--line);stroke-width:1}
+.axis{font-size:13px;fill:var(--ink);font-family:Inter,sans-serif;font-weight:600}
+.shape{fill:rgba(31,111,92,.18);stroke:var(--accent);stroke-width:2.5;transition:all .5s var(--ease)}
+.dot{fill:var(--accent);transition:all .5s var(--ease)}
+.radar-note{font-size:.8rem;color:var(--mut);margin-top:.8rem}

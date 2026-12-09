@@ -44,7 +44,27 @@
   </div>
 </section>
 
-  <section id="quem">
+<section id="diagnostico" class="diag">
+  <div class="diag-grid">
+    <div class="reveal">
+      <p class="kicker">Diagnóstico</p>
+      <h2>Veja onde a sua organização <em>está hoje.</em></h2>
+      <p class="lead">Um mapa de seis áreas para começar a conversa. Os números abaixo são um exemplo: ajuste os controles e veja como o gráfico muda.</p>
+      <div class="sliders"><label class="sl"><span>Estratégia</span><input type="range" min="0" max="100" value="70" data-i="0"/><b id="v0">70</b></label><label class="sl"><span>Pessoas</span><input type="range" min="0" max="100" value="55" data-i="1"/><b id="v1">55</b></label><label class="sl"><span>Processos</span><input type="range" min="0" max="100" value="60" data-i="2"/><b id="v2">60</b></label><label class="sl"><span>Finanças</span><input type="range" min="0" max="100" value="65" data-i="3"/><b id="v3">65</b></label><label class="sl"><span>Clientes</span><input type="range" min="0" max="100" value="75" data-i="4"/><b id="v4">75</b></label><label class="sl"><span>Inovação</span><input type="range" min="0" max="100" value="45" data-i="5"/><b id="v5">45</b></label></div>
+      <a class="btn" href="#contato">Fazer diagnóstico completo →</a>
+    </div>
+    <div class="radar reveal">
+      <svg viewBox="0 0 420 420" role="img" aria-label="Gráfico radar com seis áreas de gestão">
+        <polygon points="200.0,162.5 232.5,181.2 232.5,218.8 200.0,237.5 167.5,218.8 167.5,181.2" class="ring"/><polygon points="200.0,125.0 265.0,162.5 265.0,237.5 200.0,275.0 135.0,237.5 135.0,162.5" class="ring"/><polygon points="200.0,87.5 297.4,143.8 297.4,256.2 200.0,312.5 102.6,256.3 102.6,143.8" class="ring"/><polygon points="200.0,50.0 329.9,125.0 329.9,275.0 200.0,350.0 70.1,275.0 70.1,125.0" class="ring"/><line x1="200" y1="200" x2="200.0" y2="50.0" class="spoke"/><line x1="200" y1="200" x2="329.9" y2="125.0" class="spoke"/><line x1="200" y1="200" x2="329.9" y2="275.0" class="spoke"/><line x1="200" y1="200" x2="200.0" y2="350.0" class="spoke"/><line x1="200" y1="200" x2="70.1" y2="275.0" class="spoke"/><line x1="200" y1="200" x2="70.1" y2="125.0" class="spoke"/>
+        <polygon id="shape" points="200.0,95.0 271.4,158.8 277.9,245.0 200.0,297.5 102.6,256.3 141.5,166.2" class="shape"/>
+        <circle cx="200.0" cy="95.0" r="5" class="dot" data-i="0"/><circle cx="271.4" cy="158.8" r="5" class="dot" data-i="1"/><circle cx="277.9" cy="245.0" r="5" class="dot" data-i="2"/><circle cx="200.0" cy="297.5" r="5" class="dot" data-i="3"/><circle cx="102.6" cy="256.3" r="5" class="dot" data-i="4"/><circle cx="141.5" cy="166.2" r="5" class="dot" data-i="5"/><text x="200.0" y="29.0" text-anchor="middle" class="axis">Estratégia</text><text x="352.4" y="117.0" text-anchor="middle" class="axis">Pessoas</text><text x="352.4" y="293.0" text-anchor="middle" class="axis">Processos</text><text x="200.0" y="381.0" text-anchor="middle" class="axis">Finanças</text><text x="47.6" y="293.0" text-anchor="middle" class="axis">Clientes</text><text x="47.6" y="117.0" text-anchor="middle" class="axis">Inovação</text>
+      </svg>
+      <p class="radar-note">Exemplo ilustrativo</p>
+    </div>
+  </div>
+</section>
+
+    <section id="quem">
     <h2>Quem somos</h2>
     <p class="lead">A Evolucionar atua em gestão organizacional, com Gualter Rocha à frente dos projetos. [Resumo de experiência e formação a confirmar.]</p>
   </section>
@@ -136,6 +156,26 @@
 <script>
 const bmcIO = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; e.target.querySelectorAll(".bmc-b").forEach((b,i)=>setTimeout(()=>b.classList.add("in"),i*120)); bmcIO.unobserve(e.target); }), { threshold: .2 });
 const bmcEl = document.querySelector(".bmc"); if (bmcEl) bmcIO.observe(bmcEl);
+</script>
+<script>
+
+/* diagnóstico: os controles atualizam o radar */
+(function(){
+  const N=6, cx=200, cy=200, R=150;
+  const pt=(i,v)=>{const a=-Math.PI/2+2*Math.PI*i/N, r=R*v/100; return [cx+r*Math.cos(a), cy+r*Math.sin(a)];};
+  const shape=document.getElementById('shape'); if(!shape) return;
+  const dots=[...document.querySelectorAll('.dot')];
+  const sliders=[...document.querySelectorAll('.sliders input')];
+  const update=()=>{
+    const vals=sliders.map(s=>+s.value);
+    const pts=vals.map((v,i)=>pt(i,v));
+    shape.setAttribute('points',pts.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' '));
+    dots.forEach((d,i)=>{d.setAttribute('cx',pts[i][0].toFixed(1)); d.setAttribute('cy',pts[i][1].toFixed(1));});
+    vals.forEach((v,i)=>{document.getElementById('v'+i).textContent=v;});
+  };
+  sliders.forEach(s=>s.addEventListener('input',update));
+  update();
+})();
 </script>
 </body>
 </html>
