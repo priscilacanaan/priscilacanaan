@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380">
+  <rect width="900" height="380" fill="#F0C832"/>
+  <!-- baquetas batendo na pele da bateria -->
+  <line x1="78" y1="36" x2="150" y2="150" stroke="#5C3D1E" stroke-width="13" stroke-linecap="round"/>
+  <line x1="262" y1="36" x2="190" y2="150" stroke="#5C3D1E" stroke-width="13" stroke-linecap="round"/>
+  <!-- bateria -->
+  <circle cx="170" cy="236" r="118" fill="#5C3D1E"/>
+  <circle cx="170" cy="236" r="104" fill="#F0C832"/>
+  <circle cx="170" cy="236" r="90" fill="#FFFFFF"/>
+  <circle cx="170" cy="236" r="70" fill="#5C3D1E"/>
+  <circle cx="170" cy="236" r="110" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="3 9" opacity="0.8"/>
+  <text x="170" y="250" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="300" font-size="40" fill="#FFFFFF" letter-spacing="4">ALMA</text>
+  <!-- nome da loja -->
+  <text x="520" y="222" font-family="Montserrat, Arial, sans-serif" font-weight="300" font-size="104" fill="#FFFFFF" letter-spacing="6">ALMA</text>
+  <text x="524" y="312" font-family="Montserrat, Arial, sans-serif" font-weight="400" font-size="50" fill="#5C3D1E" letter-spacing="16">MUSICAL</text>
+</svg>
