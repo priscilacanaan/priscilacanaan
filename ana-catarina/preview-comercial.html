@@ -77,6 +77,9 @@ details{font-size:.85rem;color:var(--mut)}
 summary{cursor:pointer;text-decoration:underline}
 footer{padding:2rem 6vw;color:var(--mut);font-size:.85rem}
 [hidden]{display:none!important}
+.aic{display:flex;align-items:center;justify-content:center;gap:.9rem;margin-top:1.2rem;line-height:1.35}
+.aic img{filter:brightness(0);flex:none}
+.aic strong{display:block;font:400 1.25rem var(--serif)}
 @media(max-width:1150px){.links{display:none}}
 @media(max-width:1000px){.g3,.g4{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){
@@ -84,7 +87,7 @@ footer{padding:2rem 6vw;color:var(--mut);font-size:.85rem}
  .hero,.about,.contact{grid-template-columns:1fr;gap:2rem}
  .grid,.opts{grid-template-columns:1fr}
  .contact{padding:1.5rem}
- .portrait{max-width:300px}
+ .photo{max-width:300px}
  .nav{padding:.7rem 4vw}.nav .right>.btn{display:none}
 }
 </style>
@@ -109,7 +112,10 @@ footer{padding:2rem 6vw;color:var(--mut);font-size:.85rem}
     <div class="cta"><a class="btn" href="#check" data-k="h_b1">Fazer o pré-diagnóstico</a><a class="btn line" data-book href="#contact" data-k="h_b2">Conversa de 20 minutos</a></div>
     <p class="sign" data-k="h_s">Navegar a IA sem perder o que nos torna humanos.</p>
   </div>
+  <div class="photo">
   <figure class="portrait"><img src="fotos/ana-catarina.jpg" alt="Ana Catarina de Alencar" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/priscilacanaan/priscilacanaan/9fb466a/ana-catarina/fotos/ana-catarina.jpg'"></figure>
+    <p class="aic"><img src="https://www.aicollective.com/images/brand/Logo-White.svg" alt="The AI Collective" width="42" height="51"><span><strong data-k="aic">Filósofa Residente</strong>The AI Collective</span></p>
+  </div>
 </div></section>
 
 <div class="proof">
@@ -325,6 +331,7 @@ p5_m:["Boards and networks","Conseils et réseaux"],
 p5_p:["The AI Collective, THRIVE ethics board (Horizon Europe), IEEE initiative and RELAITT.","The AI Collective, conseil d’éthique de THRIVE (Horizon Europe), initiative IEEE et RELAITT."],
 p6_m:["How she works","Façon de travailler"],
 p6_p:["In English, French or Portuguese, from Paris, on site or remote, using your team’s real examples.","En anglais, français ou portugais, depuis Paris, sur place ou à distance, avec des exemples réels de votre équipe."],
+aic:["Resident Philosopher","Philosophe en résidence"],
 ask:["Request a proposal","Demander une proposition"],
 a_p1:['Lawyer and AI ethicist with a Master’s degree in Law and Technology and over a decade of legal experience. Author of <a href="https://a.co/d/0j6b39Wc" target="_blank" rel="noopener">Artificial Intelligence, Ethics and Law</a> (2022).','Avocate et spécialiste de l’éthique de l’IA, titulaire d’un master en droit et technologie, avec plus de dix ans d’expérience juridique. Auteure de <a href="https://a.co/d/0j6b39Wc" target="_blank" rel="noopener">Intelligence artificielle, éthique et droit</a> (2022).'],
 a_p2:["Resident Philosopher at The AI Collective, co-founder of RELAITT, member of the Independent Ethics Board of the Horizon Europe THRIVE project and contributor to the IEEE initiative on AI for human flourishing.","Philosophe en résidence au AI Collective, cofondatrice de RELAITT, membre du Conseil d'éthique indépendant du projet THRIVE (Horizon Europe) et contributrice de l'initiative IEEE sur l'IA pour l'épanouissement humain."],
