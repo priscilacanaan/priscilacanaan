@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ana Catarina — EU AI Act, governança de IA e treinamento</title>
+<meta name="description" content="Consultoria, treinamento e palestras sobre EU AI Act, governança de IA e julgamento humano. Ana Catarina de Alencar, Paris.">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F4F1EC;--ink:#1D1B19;--paper:#FBFAF7;--mut:#625A52;--line:#DCD5CB;--accent:#8F5235;--sans:"Instrument Sans",system-ui,sans-serif;--serif:"Newsreader",Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+em{color:var(--accent)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5.2vw,4.4rem)}
+h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:1rem}
+h3{font-size:1.4rem;margin-bottom:.5rem}
+section{padding:5rem 6vw}
+.wrap{max-width:1140px;margin:0 auto}
+.sub{color:var(--mut);max-width:65ch;margin-bottom:2rem}
+.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 6vw;background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{font:400 1.4rem var(--serif);text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:1.5rem;font-size:.92rem}
+.links a{text-decoration:none;color:var(--mut)}
+.links a:hover{color:var(--ink)}
+.right{display:flex;gap:.7rem;align-items:center}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--paper)}
+.lang button{border:0;background:none;font:500 .8rem var(--sans);padding:.35rem .6rem;border-radius:999px;cursor:pointer;color:var(--mut)}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);font:500 .95rem var(--sans);padding:.85rem 1.4rem;border-radius:999px;border:1px solid var(--ink);cursor:pointer;text-decoration:none;text-align:center}
+.btn:hover{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.line{background:transparent;color:var(--ink)}
+.sm{padding:.6rem 1.1rem;font-size:.88rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero{display:grid;grid-template-columns:1.35fr .65fr;gap:4rem;align-items:center}
+.lead{font-size:1.18rem;color:var(--mut);margin:1.5rem 0 2rem;max-width:58ch}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.sign{font:italic 400 1.2rem var(--serif);color:var(--accent);margin-top:1.8rem}
+.portrait{border-radius:200px 200px 20px 20px;overflow:hidden;aspect-ratio:3/4;background:var(--line)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.proof{border-block:1px solid var(--line);padding:1.6rem 6vw;text-align:center}
+.proof p{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.proof ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 2.2rem;font:400 1.25rem var(--serif);margin-top:.5rem}
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:1.8rem;display:flex;flex-direction:column;align-items:flex-start;gap:.6rem}
+.card p{color:var(--mut)}
+.card .btn{margin-top:auto}
+.meta{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)!important;font-weight:600}
+.alt{background:var(--paper);border-block:1px solid var(--line)}
+.alt .card{background:var(--bg)}
+.triage{background:var(--ink);color:var(--paper)}
+.triage .sub,.triage .note{color:#d9d2c8}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;border:0}
+.opts legend{margin-bottom:.8rem;font-weight:600}
+.opts label{display:flex;gap:.7rem;align-items:flex-start;border:1px solid #4a453f;border-radius:14px;padding:.8rem 1rem;cursor:pointer}
+.opts input{margin-top:.35rem;accent-color:#d99a76}
+.triage .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+#result{margin-top:1.8rem;background:var(--paper);color:var(--ink);border-radius:20px;padding:1.8rem}
+#result p{margin-bottom:1rem;max-width:70ch}
+#result .btn{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.note{font-size:.85rem;margin-top:1rem;max-width:75ch;color:var(--mut)}
+.step b{font:italic 400 1.4rem var(--serif);color:var(--accent)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.about{margin-bottom:2rem}.about p{color:var(--mut);margin-bottom:1rem}
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:3rem}
+.contact>div>p{color:var(--mut);margin-bottom:1rem}
+form{display:grid;gap:.8rem;align-content:start}
+input[type=text],input[type=email],select,textarea{width:100%;padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;background:var(--bg);font:400 1rem var(--sans);color:var(--ink)}
+.consent{display:flex;gap:.6rem;font-size:.85rem;color:var(--mut)}
+.consent input{margin-top:.3rem}
+#status{font:italic 400 1.15rem var(--serif);color:var(--accent)}
+details{font-size:.85rem;color:var(--mut)}
+summary{cursor:pointer;text-decoration:underline}
+footer{padding:2rem 6vw;color:var(--mut);font-size:.85rem}
+[hidden]{display:none!important}
+@media(max-width:1150px){.links{display:none}}
+@media(max-width:1000px){.g3,.g4{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+ section{padding:3.5rem 6vw}
+ .hero,.about,.contact{grid-template-columns:1fr;gap:2rem}
+ .grid,.opts{grid-template-columns:1fr}
+ .contact{padding:1.5rem}
+ .portrait{max-width:300px}
+ .nav{padding:.7rem 4vw}.nav .right>.btn{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#top">Ana <em>Catarina</em></a>
+  <nav class="links"><a href="#who" data-k="n1">Para quem</a><a href="#check" data-k="n2">Pré-diagnóstico</a><a href="#offer" data-k="n3">Serviços</a><a href="#workshops">Workshops</a><a href="#keynotes" data-k="n4">Palestras</a><a href="#about" data-k="n5">Perfil</a></nav>
+  <div class="right">
+    <div class="lang" role="group" aria-label="Idioma"><button data-lang="pt">PT</button><button data-lang="en">EN</button><button data-lang="fr">FR</button></div>
+    <a class="btn sm" href="#contact" data-k="talk">Falar com a Ana</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section><div class="wrap hero">
+  <div>
+    <h1 data-k="h_t">Saiba o que o EU AI Act pede da sua organização, <em>e até quando.</em></h1>
+    <p class="lead" data-k="h_p">Consultoria, treinamento e palestras para equipes jurídicas, de compliance, RH e inovação que já usam ou estão comprando IA.</p>
+    <div class="cta"><a class="btn" href="#check" data-k="h_b1">Fazer o pré-diagnóstico</a><a class="btn line" data-book href="#contact" data-k="h_b2">Conversa de 20 minutos</a></div>
+    <p class="sign" data-k="h_s">Navegar a IA sem perder o que nos torna humanos.</p>
+  </div>
+  <figure class="portrait"><img src="fotos/ana-catarina.jpg" alt="Ana Catarina de Alencar" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/priscilacanaan/priscilacanaan/9fb466a/ana-catarina/fotos/ana-catarina.jpg'"></figure>
+</div></section>
+
+<div class="proof">
+  <p data-k="proof">Trabalhos com empresas e instituições</p>
+  <ul><li>AXA Belgium</li><li>EUIPO</li><li>Jus Mundi</li><li>28DIGITAL</li><li>EIT Deep Tech Talent</li><li>Tech Show Paris</li></ul>
+</div>
+
+<section id="who"><div class="wrap">
+  <h2 data-k="w_t">Qual é a sua urgência?</h2>
+  <div class="grid">
+    <article class="card"><h3 data-k="w1_t">Jurídico, DPO e compliance</h3><p data-k="w1_p">Você sabe que a lei existe, mas falta traduzir o que ela exige de cada sistema.</p><a class="btn line sm" href="#contact" data-profile="legal" data-k="w1_b">Pedir avaliação</a></article>
+    <article class="card"><h3 data-k="w2_t">RH e treinamento</h3><p data-k="w2_p">Sua equipe usa IA todos os dias e um módulo com quiz não muda a prática.</p><a class="btn line sm" href="#contact" data-profile="hr" data-k="w2_b">Montar um workshop</a></article>
+    <article class="card"><h3 data-k="w3_t">Eventos e associações</h3><p data-k="w3_p">Você precisa de uma palestra sobre IA que o público continue discutindo depois.</p><a class="btn line sm" href="#contact" data-profile="events" data-k="w3_b">Convidar para palestrar</a></article>
+    <article class="card"><h3 data-k="w4_t">Consórcios, órgãos públicos e consultorias</h3><p data-k="w4_p">Você precisa demonstrar governança e ética a um financiador, auditor ou cliente.</p><a class="btn line sm" href="#contact" data-profile="public" data-k="w4_b">Propor parceria</a></article>
+  </div>
+</div></section>
+
+<section id="check" class="triage"><div class="wrap">
+  <h2 data-k="c_t">Seu uso de IA pode ser de alto risco?</h2>
+  <p class="sub" data-k="c_p">Marque as áreas em que sua organização usa ou pretende usar IA. O resultado aparece na hora, sem cadastro.</p>
+  <form id="triage">
+    <fieldset class="opts">
+      <legend data-k="c_l">Onde a IA entra?</legend>
+      <label><input type="checkbox" value="hr"><span data-k="c1">Recrutamento ou gestão de pessoas</span></label>
+      <label><input type="checkbox" value="edu"><span data-k="c2">Educação ou avaliação de alunos</span></label>
+      <label><input type="checkbox" value="credit"><span data-k="c3">Crédito, seguro de vida ou saúde, benefícios públicos</span></label>
+      <label><input type="checkbox" value="bio"><span data-k="c4">Biometria ou reconhecimento de emoções</span></label>
+      <label><input type="checkbox" value="infra"><span data-k="c5">Infraestrutura crítica</span></label>
+      <label><input type="checkbox" value="justice"><span data-k="c6">Justiça, polícia, migração ou processos democráticos</span></label>
+      <label><input type="checkbox" value="other"><span data-k="c7">Só atendimento, conteúdo ou produtividade</span></label>
+    </fieldset>
+    <p><button class="btn" data-k="c_b" style="margin-top:1.2rem">Ver resultado</button></p>
+  </form>
+  <div id="result" hidden aria-live="polite">
+    <h3 id="r_t"></h3><p id="r_p"></p>
+    <a class="btn" href="#contact" data-profile="legal" data-k="r_b">Enviar este resultado e pedir uma conversa</a>
+  </div>
+  <p class="note" data-k="c_n">Triagem orientativa, não é parecer jurídico. A classificação depende da finalidade do sistema, e há exceções (Artigo 6).</p>
+</div></section>
+
+<section id="offer"><div class="wrap">
+  <h2 data-k="o_t">Comece pequeno, avance quando fizer sentido.</h2>
+  <p class="sub" data-k="o_p">Cada etapa termina com algo que sua equipe pode usar.</p>
+  <div class="grid g4">
+    <article class="card step"><b>1</b><h3 data-k="o1_t">Conversa</h3><p class="meta" data-k="o1_m">20 minutos</p><p data-k="o1_p">Quais sistemas, quais países e qual prazo preocupa.</p></article>
+    <article class="card step"><b>2</b><h3 data-k="o2_t">Diagnóstico curto</h3><p class="meta" data-k="o2_m">Uma sessão</p><p data-k="o2_p">Um sistema ou caso de uso, com os próximos passos por escrito.</p></article>
+    <article class="card step"><b>3</b><h3 data-k="o3_t">Avaliação completa</h3><p class="meta" data-k="o3_m">2 a 4 semanas</p><p data-k="o3_p">Documentos, entrevistas, lista de lacunas, responsáveis e cronograma.</p></article>
+    <article class="card step"><b>4</b><h3 data-k="o4_t">Acompanhamento</h3><p class="meta" data-k="o4_m">Mensal</p><p data-k="o4_p">Revisão de novos sistemas, políticas e mudanças na regulação.</p></article>
+  </div>
+</div></section>
+
+<section id="deliver" class="alt"><div class="wrap">
+  <h2 data-k="d_t">O que entra na consultoria.</h2>
+  <p data-k="d_p" class="sub">A lacuna raramente é de conhecimento, é de tradução: o que a lei exige do seu sistema, no seu processo, e até quando.</p>
+  <div class="grid g3">
+    <article class="card"><h3 data-k="d1_t">Prontidão para o EU AI Act</h3><p data-k="d1_p">Classificação, seu papel na cadeia, documentação, transparência e prazos. Você recebe uma lista de lacunas priorizada e um plano.</p></article>
+    <article class="card"><h3 data-k="d2_t">Governança e política interna</h3><p data-k="d2_p">Política de uso, inventário de sistemas, quem decide os casos de alto risco, revisão periódica e documentação auditável.</p></article>
+    <article class="card"><h3 data-k="d3_t">Risco e impacto ético</h3><p data-k="d3_p">Quem é afetado, o que acontece quando o sistema falha e como perceber a falha cedo.</p></article>
+    <article class="card"><h3 data-k="d4_t">GDPR e IA</h3><p data-k="d4_p">Base legal, dados sensíveis, transparência, decisões automatizadas e dados emocionais.</p></article>
+    <article class="card"><h3 data-k="d5_t">Estratégia de adoção</h3><p data-k="d5_p">Onde implantar, onde esperar, o que testar primeiro e que capacidade a equipe precisa ter antes.</p></article>
+    <article class="card"><h3 data-k="d6_t">Não sabe por onde começar?</h3><p data-k="d6_p">Conte qual sistema e qual prazo preocupam. Pode ser uma avaliação completa ou apenas uma tarde.</p><a data-k="d6_b" class="btn sm" href="#contact" data-profile="legal">Falar sobre meu caso</a></article>
+  </div>
+</div></section>
+
+<section id="workshops" class="alt"><div class="wrap">
+  <h2 data-k="k_t">Três programas prontos para contratar.</h2>
+  <p class="sub" data-k="k_p">Em inglês, francês ou português, presencial ou remoto, com exemplos da sua equipe.</p>
+  <div class="grid g3">
+    <article class="card"><h3>The Trust Paradox</h3><p class="meta" data-k="k1_m">90–120 min · até 20 pessoas</p><p data-k="k1_p">Onde a confiança excessiva na IA aparece no trabalho, quanto custa e como revisar decisões.</p><a class="btn sm" href="#contact" data-profile="hr" data-k="ask">Pedir proposta</a></article>
+    <article class="card"><h3 data-k="k2_t">Alfabetização em IA nas organizações</h3><p class="meta" data-k="k2_m">Meio ou um dia · até 25 pessoas</p><p data-k="k2_p">Apoia o cumprimento do Artigo 4: limites da IA generativa, verificação e registro de decisões.</p><a class="btn sm" href="#contact" data-profile="hr" data-k="ask">Pedir proposta</a></article>
+    <article class="card"><h3>Thinking With AI, Not Through AI</h3><p class="meta" data-k="k3_m">Meio dia · até 20 pessoas</p><p data-k="k3_p">Ganhar produtividade sem perder capacidade: o que delegar e o que continuar pensando.</p><a class="btn sm" href="#contact" data-profile="hr" data-k="ask">Pedir proposta</a></article>
+  </div>
+</div></section>
+
+<section id="keynotes"><div class="wrap">
+  <h2 data-k="s_t">Palestras que o público continua discutindo.</h2>
+  <p data-k="s_p" class="sub">Cada palestra é adaptada ao público, de executivos a formuladores de políticas e não especialistas.</p>
+  <div class="grid g4">
+    <article class="card"><h3 data-k="s1_t">O paradoxo da confiança</h3><p data-k="s1_p">Por que pessoas competentes param de conferir o que a IA responde.</p></article>
+    <article class="card"><h3 data-k="s2_t">Governança da IA relacional</h3><p data-k="s2_p">O que muda quando a IA vira companhia, conselheira e fonte de autoridade.</p></article>
+    <article class="card"><h3 data-k="s3_t">Privacidade mental</h3><p data-k="s3_p">Consentimento e autonomia quando um sistema infere o que você sente.</p></article>
+    <article class="card"><h3 data-k="s4_t">IA e a alma humana</h3><p data-k="s4_p">Espiritualidade e busca de sentido quando as perguntas vão para as máquinas.</p></article>
+  </div>
+  <p data-k="s_f" class="sub" style="margin:1.8rem 0 1rem">Formatos: palestra de 45 a 60 minutos com perguntas · mesa-redonda executiva de 90 minutos · retiro de liderança de meio ou um dia · diálogo com múltiplos setores.</p>
+  <div class="cta"><a data-k="s_b" class="btn" href="#contact" data-profile="events">Convidar para palestrar</a><a data-k="s_v" class="btn line" href="https://www.youtube.com/user/AnaCatarinaAlencar" target="_blank" rel="noopener">Ver palestras em vídeo</a></div>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap">
+  <h2 data-k="p_t">Direito, ética e prática no mesmo perfil.</h2>
+  <div class="about">
+    <div><h3 data-k="p_n">Ana Catarina de Alencar</h3>
+    <p data-k="a_p1">Advogada, especialista em ética da IA, mestre em Direito e Tecnologia, com mais de uma década de experiência jurídica. Autora de <a href="https://a.co/d/0j6b39Wc" target="_blank" rel="noopener">Inteligência Artificial, Ética e Direito</a> (2022).</p>
+    </div>
+    <div>
+    <p data-k="a_p2">Filósofa Residente do The AI Collective, cofundadora da RELAITT, membro do Conselho Independente de Ética do projeto THRIVE (Horizon Europe) e colaboradora da iniciativa IEEE sobre IA para o florescimento humano.</p>
+    <p><a href="https://www.linkedin.com/in/ana-catarina-de-alencar-6b022990/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.youtube.com/user/AnaCatarinaAlencar" target="_blank" rel="noopener">YouTube</a></p>
+    </div>
+  </div>
+  <div class="grid g3">
+    <article class="card"><p data-k="p1_m" class="meta">Experiência jurídica</p><p data-k="p1_p">Mais de dez anos, incluindo a função de Head of Legal e encarregada de proteção de dados (DPO). Mestrado em Direito e Tecnologia.</p></article>
+    <article class="card"><p data-k="p2_m" class="meta">Política internacional</p><p data-k="p2_p">Selecionada para o Diálogo Global da ONU sobre Governança de IA (Genebra, 2026), com contribuição selecionada para publicação no site da consulta.</p></article>
+    <article class="card"><p data-k="p3_m" class="meta">Palestras e universidades</p><p data-k="p3_p">Sciences Po, La Sorbonne, Stanford University, National Forensic Sciences University e Earth05.</p></article>
+    <article class="card"><p data-k="p4_m" class="meta">Publicações</p><p data-k="a_r">Livro sobre IA, ética e direito (2022) e o relatório More Than a Tool: 13 diálogos, 937 inscrições, 52 países.</p><a data-k="a_b" class="btn line sm" href="#contact" data-profile="other">Pedir o resumo executivo</a></article>
+    <article class="card"><p data-k="p5_m" class="meta">Conselhos e redes</p><p data-k="p5_p">The AI Collective, conselho de ética do THRIVE (Horizon Europe), iniciativa IEEE e RELAITT.</p></article>
+    <article class="card"><p data-k="p6_m" class="meta">Como trabalha</p><p data-k="p6_p">Em inglês, francês ou português, de Paris, presencial ou remoto, com exemplos reais da sua equipe.</p></article>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+  <div>
+    <h2 data-k="f_t">Conte qual é o problema.</h2>
+    <p data-k="f_p">Qual sistema, qual equipe ou qual evento? Se não for o caso de contratar, você vai ouvir isso com franqueza.</p>
+    <p>Paris · <span data-k="remote">atendimento internacional e remoto</span></p>
+    <p><a href="mailto:ana@aicollective.com">ana@aicollective.com</a><br><a href="tel:+33635236254">+33 6 35 23 62 54</a></p>
+  </div>
+  <form id="lead">
+    <input type="text" name="name" data-ph="ph_n" placeholder="Nome" aria-label="Nome" autocomplete="name" required>
+    <input type="email" name="email" data-ph="ph_e" placeholder="E-mail profissional" aria-label="E-mail" autocomplete="email" required>
+    <input type="text" name="org" data-ph="ph_o" placeholder="Organização" aria-label="Organização" autocomplete="organization">
+    <select name="profile" id="profile" aria-label="Perfil">
+      <option value="legal" data-k="w1_t">Jurídico, DPO e compliance</option>
+      <option value="hr" data-k="w2_t">RH e treinamento</option>
+      <option value="events" data-k="w3_t">Eventos e associações</option>
+      <option value="public" data-k="w4_t">Consórcios, órgãos públicos e consultorias</option>
+      <option value="other" data-k="p_o">Outro</option>
+    </select>
+    <textarea name="message" id="message" rows="5" data-ph="ph_m" placeholder="O que você precisa resolver?" aria-label="Mensagem"></textarea>
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+    <label class="consent"><input type="checkbox" required><span data-k="f_c">Autorizo o uso destes dados para responder ao meu contato.</span></label>
+    <details><summary data-k="pv_t">Aviso de privacidade</summary><p data-k="pv_p">Responsável: Ana Catarina de Alencar. Seus dados servem só para responder ao contato e não são vendidos. Você pode pedir acesso, correção ou exclusão por e-mail.</p><p data-k="pv_s" data-sheet hidden>Os contatos são guardados em uma planilha do Google.</p></details>
+    <button class="btn" data-k="f_b">Enviar</button>
+    <p id="status" role="status"></p>
+  </form>
+</div></section>
+
+</main>
+<footer>© 2026 Ana Catarina de Alencar · Paris</footer>
+
+<script>
+/* ===== CONFIGURAR ANTES DE PUBLICAR ===== */
+const FORM_ENDPOINT = '';   // URL "…/exec" do Apps Script (ver planilha-leads.gs). Vazio = abre o WhatsApp.
+const BOOKING_URL   = '';   // link de agenda (Calendly, Cal.com). Vazio = leva ao formulário.
+const WHATSAPP      = '33635236254';
+
+/* [inglês, francês]; o português está no HTML */
+const T = {
+n1:["Who it's for","Pour qui"],n2:["Pre-check","Pré-diagnostic"],n3:["Services","Services"],n4:["Talks","Conférences"],n5:["Profile","Profil"],talk:["Talk to Ana","Parler à Ana"],
+h_t:["Know what the EU AI Act asks of your organization, <em>and by when.</em>","Sachez ce que l'EU AI Act demande à votre organisation, <em>et pour quand.</em>"],
+h_p:["Advisory, training and keynotes for legal, compliance, HR and innovation teams already using or buying AI.","Conseil, formation et conférences pour les équipes juridiques, conformité, RH et innovation qui utilisent ou achètent déjà de l'IA."],
+h_b1:["Take the pre-check","Faire le pré-diagnostic"],h_b2:["20-minute conversation","Échange de 20 minutes"],
+h_s:["Navigating AI without losing what makes us human.","Naviguer dans l'IA sans perdre ce qui nous rend humains."],
+proof:["Work with companies and institutions","Travaux avec des entreprises et institutions"],
+w_t:["What is your pressing need?","Quelle est votre urgence ?"],
+w1_t:["Legal, DPO and compliance","Juridique, DPO et conformité"],w1_p:["You know the law exists, but need to translate what it asks of each system.","Vous savez que la loi existe, mais il faut traduire ce qu'elle exige de chaque système."],w1_b:["Request an assessment","Demander une évaluation"],
+w2_t:["HR and learning","RH et formation"],w2_p:["Your team uses AI every day, and a module with a quiz does not change practice.","Votre équipe utilise l'IA chaque jour, et un module avec quiz ne change pas les pratiques."],w2_b:["Plan a workshop","Préparer un atelier"],
+w3_t:["Events and associations","Événements et associations"],w3_p:["You need an AI talk your audience keeps discussing afterwards.","Il vous faut une conférence sur l'IA dont le public reparle ensuite."],w3_b:["Invite Ana to speak","Inviter Ana à intervenir"],
+w4_t:["Consortia, public bodies and consultancies","Consortiums, organismes publics et cabinets"],w4_p:["You need to show governance and ethics to a funder, auditor or client.","Vous devez démontrer gouvernance et éthique à un financeur, un auditeur ou un client."],w4_b:["Propose a partnership","Proposer un partenariat"],
+c_t:["Could your use of AI be high-risk?","Votre usage de l'IA pourrait-il être à haut risque ?"],
+c_p:["Tick the areas where your organization uses or plans to use AI. The result appears at once, no sign-up.","Cochez les domaines où votre organisation utilise ou prévoit d'utiliser l'IA. Résultat immédiat, sans inscription."],
+c_l:["Where does AI come in?","Où intervient l'IA ?"],
+c1:["Recruitment or people management","Recrutement ou gestion du personnel"],c2:["Education or student assessment","Éducation ou évaluation des élèves"],c3:["Credit, life or health insurance, public benefits","Crédit, assurance vie ou santé, prestations publiques"],c4:["Biometrics or emotion recognition","Biométrie ou reconnaissance des émotions"],c5:["Critical infrastructure","Infrastructures critiques"],c6:["Justice, police, migration or democratic processes","Justice, police, migration ou processus démocratiques"],c7:["Only customer service, content or productivity","Seulement service client, contenu ou productivité"],
+c_b:["See result","Voir le résultat"],r_b:["Send this result and ask for a conversation","Envoyer ce résultat et demander un échange"],
+c_n:["Indicative screening, not legal advice. Classification depends on the system's intended purpose, and there are exceptions (Article 6).","Repérage indicatif, ce n'est pas un avis juridique. La classification dépend de la finalité du système et il existe des exceptions (article 6)."],
+o_t:["Start small, go further when it makes sense.","Commencez petit, allez plus loin quand c'est utile."],o_p:["Each step ends with something your team can use.","Chaque étape aboutit à un résultat utilisable par votre équipe."],
+o1_t:["Conversation","Échange"],o1_m:["20 minutes","20 minutes"],o1_p:["Which systems, which countries and which deadline worries you.","Quels systèmes, quels pays et quelle échéance vous inquiète."],
+o2_t:["Short diagnostic","Diagnostic court"],o2_m:["One session","Une séance"],o2_p:["One system or use case, with next steps in writing.","Un système ou cas d'usage, avec les prochaines étapes par écrit."],
+o3_t:["Full assessment","Évaluation complète"],o3_m:["2 to 4 weeks","2 à 4 semaines"],o3_p:["Documents, interviews, gap list, owners and timeline.","Documents, entretiens, liste des écarts, responsables et calendrier."],
+o4_t:["Ongoing support","Suivi"],o4_m:["Monthly","Mensuel"],o4_p:["Review of new systems, policies and regulatory changes.","Revue des nouveaux systèmes, des politiques et des évolutions réglementaires."],
+k_t:["Three programs ready to book.","Trois programmes prêts à réserver."],k_p:["In English, French or Portuguese, on site or remote, using your team's examples.","En anglais, français ou portugais, sur place ou à distance, avec les exemples de votre équipe."],
+k1_m:["90–120 min · up to 20 people","90–120 min · jusqu'à 20 personnes"],k1_p:["Where overreliance on AI shows up at work, what it costs and how to review decisions.","Où la dépendance à l'IA apparaît au travail, ce qu'elle coûte et comment revoir les décisions."],
+k2_t:["AI literacy for organizations","Littératie en IA dans les organisations"],k2_m:["Half or full day · up to 25 people","Demi-journée ou journée · jusqu'à 25 personnes"],k2_p:["Supports your Article 4 duty: limits of generative AI, verification and recording decisions.","Soutient votre obligation au titre de l'article 4 : limites de l'IA générative, vérification et traçabilité des décisions."],
+k3_m:["Half day · up to 20 people","Demi-journée · jusqu'à 20 personnes"],k3_p:["Gain productivity without losing capability: what to delegate and what to keep thinking through.","Gagner en productivité sans perdre en compétence : quoi déléguer et quoi continuer à penser."],
+d_t:["What the advisory work covers.","Ce que couvre le conseil."],
+d_p:["The gap is rarely knowledge, it is translation: what the law asks of your system, in your process, and by when.","Le manque est rarement une question de connaissance, mais de traduction : ce que la loi exige de votre système, dans votre processus, et pour quand."],
+d1_t:["EU AI Act readiness","Préparation à l'EU AI Act"],
+d1_p:["Classification, your role in the value chain, documentation, transparency and timeline. You receive a prioritised gap list and a plan.","Classification, votre rôle dans la chaîne de valeur, documentation, transparence et calendrier. Vous recevez une liste priorisée des écarts et un plan."],
+d2_t:["Governance and internal policy","Gouvernance et politique interne"],
+d2_p:["Use policy, system inventory, decision rights for high-risk cases, review cadence and auditable documentation.","Politique d'usage, inventaire des systèmes, responsabilités de décision pour les cas à haut risque, revues périodiques et documentation auditable."],
+d3_t:["Risk and ethical impact","Risque et impact éthique"],
+d3_p:["Who is affected, what happens when the system fails and how to make failure visible early.","Qui est concerné, ce qui se passe quand le système échoue et comment repérer la défaillance tôt."],
+d4_t:["GDPR and AI","RGPD et IA"],
+d4_p:["Lawful basis, special category data, transparency, automated decisions and emotional data.","Base légale, données sensibles, transparence, décisions automatisées et données émotionnelles."],
+d5_t:["Adoption strategy","Stratégie d'adoption"],
+d5_p:["Where to deploy, where to hold back, what to pilot and what capability the team needs first.","Où déployer, où attendre, quoi expérimenter et quelles compétences l'équipe doit avoir avant."],
+d6_t:["Not sure where to start?","Vous ne savez pas par où commencer ?"],
+d6_p:["Say which system and which deadline worry you. It may need a full assessment or just an afternoon.","Dites quel système et quelle échéance vous inquiètent. Il faudra peut-être une évaluation complète, ou seulement un après-midi."],
+d6_b:["Discuss my case","Parler de mon cas"],
+s_t:["Talks your audience keeps discussing.","Des conférences dont le public reparle."],
+s_p:["Each talk is adapted to the audience, from executives to policymakers and non-specialists.","Chaque conférence est adaptée au public, des dirigeants aux décideurs publics et aux non-spécialistes."],
+s1_t:["The Trust Paradox","Le paradoxe de la confiance"],
+s1_p:["Why competent people stop checking AI outputs.","Pourquoi des personnes compétentes cessent de vérifier les réponses de l'IA."],
+s2_t:["Relational AI governance","Gouvernance de l'IA relationnelle"],
+s2_p:["What changes when AI becomes companion, adviser and source of authority.","Ce qui change quand l'IA devient compagne, conseillère et source d'autorité."],
+s3_t:["Mental privacy","Vie privée mentale"],
+s3_p:["Consent and autonomy when a system can infer how you feel.","Consentement et autonomie quand un système peut deviner ce que vous ressentez."],
+s4_t:["AI and the human soul","L'IA et l'âme humaine"],
+s4_p:["Spirituality and the search for meaning when questions go to machines.","Spiritualité et quête de sens quand les questions sont posées aux machines."],
+s_f:["Formats: 45–60 minute keynote with Q&A · 90-minute executive roundtable · half or full day leadership retreat · multistakeholder dialogue.","Formats : conférence de 45 à 60 minutes avec questions · table ronde exécutive de 90 minutes · séminaire de direction d'une demi-journée ou d'une journée · dialogue multipartite."],
+s_b:["Invite Ana to speak","Inviter Ana à intervenir"],
+s_v:["Watch talks","Voir les conférences en vidéo"],
+p_t:["Law, ethics and practice in one profile.","Droit, éthique et pratique dans un même profil."],
+p_n:["Ana Catarina de Alencar","Ana Catarina de Alencar"],
+p1_m:["Legal experience","Expérience juridique"],
+p1_p:["Over ten years, including as Head of Legal and Data Protection Officer. Master’s degree in Law and Technology.","Plus de dix ans, notamment comme responsable juridique et déléguée à la protection des données (DPO). Master en droit et technologie."],
+p2_m:["International policy","Politique internationale"],
+p2_p:["Selected participant in the UN Global Dialogue on AI Governance (Geneva, 2026), with a contribution selected for publication on the consultation website.","Sélectionnée au Dialogue mondial de l'ONU sur la gouvernance de l'IA (Genève, 2026), avec une contribution retenue pour publication sur le site de la consultation."],
+p3_m:["Speaking and universities","Conférences et universités"],
+p3_p:["Sciences Po, La Sorbonne, Stanford University, National Forensic Sciences University and Earth05.","Sciences Po, La Sorbonne, Stanford University, National Forensic Sciences University et Earth05."],
+p4_m:["Publications","Publications"],
+a_r:["A book on AI, ethics and law (2022) and the report More Than a Tool: 13 dialogues, 937 registrations, 52 countries.","Un livre sur l’IA, l’éthique et le droit (2022) et le rapport More Than a Tool : 13 dialogues, 937 inscriptions, 52 pays."],
+a_b:["Ask for the executive summary","Demander la synthèse"],
+p5_m:["Boards and networks","Conseils et réseaux"],
+p5_p:["The AI Collective, THRIVE ethics board (Horizon Europe), IEEE initiative and RELAITT.","The AI Collective, conseil d’éthique de THRIVE (Horizon Europe), initiative IEEE et RELAITT."],
+p6_m:["How she works","Façon de travailler"],
+p6_p:["In English, French or Portuguese, from Paris, on site or remote, using your team’s real examples.","En anglais, français ou portugais, depuis Paris, sur place ou à distance, avec des exemples réels de votre équipe."],
+ask:["Request a proposal","Demander une proposition"],
+a_p1:['Lawyer and AI ethicist with a Master’s degree in Law and Technology and over a decade of legal experience. Author of <a href="https://a.co/d/0j6b39Wc" target="_blank" rel="noopener">Artificial Intelligence, Ethics and Law</a> (2022).','Avocate et spécialiste de l’éthique de l’IA, titulaire d’un master en droit et technologie, avec plus de dix ans d’expérience juridique. Auteure de <a href="https://a.co/d/0j6b39Wc" target="_blank" rel="noopener">Intelligence artificielle, éthique et droit</a> (2022).'],
+a_p2:["Resident Philosopher at The AI Collective, co-founder of RELAITT, member of the Independent Ethics Board of the Horizon Europe THRIVE project and contributor to the IEEE initiative on AI for human flourishing.","Philosophe en résidence au AI Collective, cofondatrice de RELAITT, membre du Conseil d'éthique indépendant du projet THRIVE (Horizon Europe) et contributrice de l'initiative IEEE sur l'IA pour l'épanouissement humain."],
+
+f_t:["Tell me the problem.","Parlez-moi du problème."],f_p:["Which system, team or event? If hiring is not the answer, you will be told so frankly.","Quel système, quelle équipe ou quel événement ? Si une mission n'est pas nécessaire, on vous le dira franchement."],
+remote:["international and remote work","à l'international et à distance"],p_o:["Other","Autre"],
+ph_n:["Name","Nom"],ph_e:["Work e-mail","E-mail professionnel"],ph_o:["Organization","Organisation"],ph_m:["What do you need to solve?","Que devez-vous résoudre ?"],
+f_c:["I agree to the use of this data to answer my enquiry.","J'accepte l'utilisation de ces données pour répondre à ma demande."],
+pv_s:["Enquiries are stored in a Google spreadsheet.","Les demandes sont enregistrées dans une feuille de calcul Google."],
+pv_t:["Privacy notice","Avis de confidentialité"],pv_p:["Controller: Ana Catarina de Alencar. Your data is used only to answer your enquiry and is not sold. You may ask for access, correction or deletion by e-mail.","Responsable : Ana Catarina de Alencar. Vos données servent uniquement à répondre à votre demande et ne sont pas vendues. Vous pouvez demander l'accès, la rectification ou la suppression par e-mail."],
+f_b:["Send","Envoyer"]
+};
+
+/* textos gerados pelo script: [pt, en, fr] */
+const M = {
+ banned:[["Atenção: pode ser prática proibida","Warning: this may be a prohibited practice","Attention : pratique possiblement interdite"],
+  ["Reconhecer emoções no trabalho ou no ensino é proibido pelo Artigo 5, salvo por razões médicas ou de segurança. Outros usos de biometria podem ser de alto risco. Vale revisar o caso agora.","Recognizing emotions at work or in education is prohibited under Article 5, except for medical or safety reasons. Other biometric uses may be high-risk. Review this case now.","La reconnaissance des émotions au travail ou dans l'enseignement est interdite par l'article 5, sauf raisons médicales ou de sécurité. D'autres usages biométriques peuvent être à haut risque. Ce cas est à examiner dès maintenant."]],
+ high:[["Seu caso pode ser de alto risco","Your case may be high-risk","Votre cas pourrait être à haut risque"],
+  ["As áreas marcadas aparecem no Anexo III. As obrigações de alto risco dessa lista se aplicam a partir de 2 de dezembro de 2027. O primeiro passo é inventariar os sistemas e classificar cada um.","The areas you ticked appear in Annex III. High-risk obligations for that list apply from 2 December 2027. The first step is to inventory your systems and classify each one.","Les domaines cochés figurent à l'annexe III. Les obligations à haut risque de cette liste s'appliquent à partir du 2 décembre 2027. La première étape : inventorier les systèmes et les classer."]],
+ low:[["Talvez não seja alto risco, mas há deveres","It may not be high-risk, but duties remain","Peut-être pas à haut risque, mais des devoirs existent"],
+  ["Medidas de alfabetização em IA para a equipe (Artigo 4) já são exigidas, e pode haver deveres de transparência, além do GDPR.","Measures to support staff AI literacy (Article 4) are already required, and transparency duties may apply, along with the GDPR.","Des mesures de littératie en IA pour le personnel (article 4) sont déjà exigées, et des obligations de transparence peuvent s'appliquer, en plus du RGPD."]],
+ none:["Marque pelo menos uma opção.","Tick at least one option.","Cochez au moins une option."],
+ result:["Resultado do pré-diagnóstico","Pre-check result","Résultat du pré-diagnostic"],
+ sending:["Enviando…","Sending…","Envoi…"],
+ sent:["Recebido. A resposta vai para o seu e-mail.","Received. The reply will go to your e-mail.","Bien reçu. La réponse arrivera par e-mail."],
+ wa:["Falta um passo: envie a mensagem que abriu no WhatsApp.","One more step: send the message that opened in WhatsApp.","Encore une étape : envoyez le message ouvert dans WhatsApp."],
+ fail:["Não foi possível enviar. Escreva para ana@aicollective.com.","Could not send. Please write to ana@aicollective.com.","Envoi impossible. Écrivez à ana@aicollective.com."]
+};
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const PT = new Map($$('[data-k]').map(e => [e, e.innerHTML]));
+const PH = new Map($$('[data-ph]').map(e => [e, e.placeholder]));
+let lang = 'pt', last = null;
+const i = () => ['pt','en','fr'].indexOf(lang);
+
+function showResult(){
+  if (!last) return;
+  $('#r_t').textContent = M[last][0][i()];
+  $('#r_p').textContent = M[last][1][i()];
+}
+function setLang(l){
+  lang = ['pt','en','fr'].includes(l) ? l : 'pt';
+  PT.forEach((pt, e) => e.innerHTML = lang === 'pt' ? pt : (T[e.dataset.k]?.[i()-1] ?? pt));
+  PH.forEach((pt, e) => e.placeholder = lang === 'pt' ? pt : T[e.dataset.ph][i()-1]);
+  $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+  document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+  try { localStorage.setItem('ac-lang', lang); } catch(e) {}
+  showResult();
+}
+$$('[data-lang]').forEach(b => b.onclick = () => setLang(b.dataset.lang));
+let saved; try { saved = localStorage.getItem('ac-lang'); } catch(e) {}
+setLang(new URLSearchParams(location.search).get('lang') || saved || navigator.language.slice(0,2));
+
+if (BOOKING_URL) $$('[data-book]').forEach(a => { a.href = BOOKING_URL; a.target = '_blank'; a.rel = 'noopener'; });
+
+if (FORM_ENDPOINT) $('[data-sheet]').hidden = false;
+
+$$('[data-profile]').forEach(a => a.addEventListener('click', () => $('#profile').value = a.dataset.profile));
+
+$('#triage').onsubmit = e => {
+  e.preventDefault();
+  const v = $$('#triage input:checked').map(c => c.value);
+  if (!v.length) { $('#result').hidden = false; $('#r_t').textContent = M.none[i()]; $('#r_p').textContent = ''; $('#result .btn').hidden = true; last = null; return; }
+  last = v.includes('bio') ? 'banned' : v.some(x => x !== 'other') ? 'high' : 'low';
+  $('#result').hidden = false; $('#result .btn').hidden = false;
+  showResult();
+};
+$('#result .btn').addEventListener('click', () => {
+  const areas = $$('#triage input:checked').map(c => c.nextElementSibling.textContent).join(', ');
+  $('#message').value = `${M.result[i()]}: ${$('#r_t').textContent}\n${areas}`;
+});
+
+$('#lead').onsubmit = async e => {
+  e.preventDefault();
+  const f = e.target, data = Object.fromEntries(new FormData(f)), status = $('#status');
+  data.language = lang;
+  data.source = new URLSearchParams(location.search).get('utm_source') || 'site';
+  if (!FORM_ENDPOINT) {
+    const text = [data.name, data.email, data.org, f.profile.selectedOptions[0].text, '', data.message].join('\n');
+    window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    status.textContent = M.wa[i()];
+    return;
+  }
+  status.textContent = M.sending[i()];
+  try {
+    const r = await fetch(FORM_ENDPOINT, { method:'POST', headers:{'Content-Type':'text/plain;charset=utf-8'}, body:JSON.stringify(data) });
+    if (!r.ok || !(await r.json()).ok) throw new Error(r.status);
+    f.reset(); status.textContent = M.sent[i()];
+  } catch { status.textContent = M.fail[i()]; }
+};
+</script>
+</body>
+</html>
