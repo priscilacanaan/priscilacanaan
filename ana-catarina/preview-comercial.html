@@ -77,6 +77,9 @@ details{font-size:.85rem;color:var(--mut)}
 summary{cursor:pointer;text-decoration:underline}
 footer{padding:2rem 6vw;color:var(--mut);font-size:.85rem}
 [hidden]{display:none!important}
+.cookie{position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:20;max-width:760px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem 1.2rem;padding:1rem 1.3rem;background:var(--ink);color:var(--paper);border-radius:18px;font-size:.9rem;box-shadow:0 18px 40px -20px rgba(29,27,25,.6)}
+.cookie p{flex:1 1 320px}
+.cookie .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
 .aic{display:flex;align-items:center;justify-content:center;gap:.9rem;margin-top:1.2rem;line-height:1.35}
 .aic img{filter:brightness(0);flex:none}
 .aic strong{display:block;font:400 1.25rem var(--serif)}
@@ -252,6 +255,11 @@ footer{padding:2rem 6vw;color:var(--mut);font-size:.85rem}
 </div></section>
 
 </main>
+<div class="cookie" id="cookie" role="region" aria-label="Cookies" hidden>
+  <p data-k="ck_t">Este site não usa cookies de publicidade nem de análise. Guardamos no seu navegador apenas o idioma escolhido e o fechamento deste aviso. Fontes e algumas imagens vêm de servidores externos.</p>
+  <button type="button" class="btn sm" data-k="ck_b">Entendi</button>
+</div>
+
 <footer>© 2026 Ana Catarina de Alencar · Paris</footer>
 
 <script>
@@ -332,6 +340,8 @@ p5_p:["The AI Collective, THRIVE ethics board (Horizon Europe), IEEE initiative 
 p6_m:["How she works","Façon de travailler"],
 p6_p:["In English, French or Portuguese, from Paris, on site or remote, using your team’s real examples.","En anglais, français ou portugais, depuis Paris, sur place ou à distance, avec des exemples réels de votre équipe."],
 aic:["Resident Philosopher","Philosophe en résidence"],
+ck_t:["This site uses no advertising or analytics cookies. Your browser only stores the chosen language and that you closed this notice. Fonts and some images come from external servers.","Ce site n'utilise pas de cookies publicitaires ni d'analyse. Votre navigateur enregistre seulement la langue choisie et la fermeture de cet avis. Les polices et certaines images proviennent de serveurs externes."],
+ck_b:["Got it","Compris"],
 ask:["Request a proposal","Demander une proposition"],
 a_p1:['Lawyer and AI ethicist with a Master’s degree in Law and Technology and over a decade of legal experience. Author of <a href="https://a.co/d/0j6b39Wc" target="_blank" rel="noopener">Artificial Intelligence, Ethics and Law</a> (2022).','Avocate et spécialiste de l’éthique de l’IA, titulaire d’un master en droit et technologie, avec plus de dix ans d’expérience juridique. Auteure de <a href="https://a.co/d/0j6b39Wc" target="_blank" rel="noopener">Intelligence artificielle, éthique et droit</a> (2022).'],
 a_p2:["Resident Philosopher at The AI Collective, co-founder of RELAITT, member of the Independent Ethics Board of the Horizon Europe THRIVE project and contributor to the IEEE initiative on AI for human flourishing.","Philosophe en résidence au AI Collective, cofondatrice de RELAITT, membre du Conseil d'éthique indépendant du projet THRIVE (Horizon Europe) et contributrice de l'initiative IEEE sur l'IA pour l'épanouissement humain."],
@@ -384,6 +394,10 @@ function setLang(l){
 $$('[data-lang]').forEach(b => b.onclick = () => setLang(b.dataset.lang));
 let saved; try { saved = localStorage.getItem('ac-lang'); } catch(e) {}
 setLang(new URLSearchParams(location.search).get('lang') || saved || navigator.language.slice(0,2));
+
+let seen; try { seen = localStorage.getItem('ac-cookie'); } catch(e) {}
+$('#cookie').hidden = !!seen;
+$('#cookie button').onclick = () => { $('#cookie').hidden = true; try { localStorage.setItem('ac-cookie', '1'); } catch(e) {} };
 
 if (BOOKING_URL) $$('[data-book]').forEach(a => { a.href = BOOKING_URL; a.target = '_blank'; a.rel = 'noopener'; });
 
