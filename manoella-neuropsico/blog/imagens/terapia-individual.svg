@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">Espaço tranquilo com um arco de luz</title>
+  <desc id="d">Ilustração original: um arco de luz em tons de bege sobre um fundo calmo, representando um espaço de cuidado individual.</desc>
+  <rect width="1200" height="630" fill="#F7F2EB"/>
+  <path d="M380 520 V320 A220 220 0 0 1 820 320 V520" stroke="#CDB49A" stroke-width="28" fill="none"/>
+  <path d="M460 520 V320 A140 140 0 0 1 740 320 V520" stroke="#8A6A52" stroke-width="10" fill="none"/>
+  <circle cx="600" cy="300" r="34" fill="#D9BFA6"/>
+  <path d="M250 540 H950" stroke="#3A2E26" stroke-width="2" opacity=".4"/>
+  <text x="600" y="590" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#3A2E26">Um espaço seu, sem julgamentos</text>
+</svg>

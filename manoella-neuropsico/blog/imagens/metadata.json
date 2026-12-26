@@ -1,0 +1,53 @@
+{
+  "_nota": "Imagens originais criadas para este site (ilustrações SVG). Sem fotos de terceiros. A licença sugerida é CC BY 4.0, que exige crédito; a autora pode alterar antes de publicar.",
+  "imagens": [
+    {
+      "arquivo": "tdah-adultos.svg",
+      "usada_em": "blog/tdah-em-adultos.html",
+      "titulo": "Pontos dispersos que se organizam em linhas",
+      "descricao": "Pontos espalhados que se alinham em linhas, representando a organização da atenção no TDAH.",
+      "alt": "Pontos dispersos que se organizam em linhas, ilustrando a organização da atenção no TDAH",
+      "palavras_chave": ["TDAH adultos", "atenção", "organização", "psicóloga Belém"],
+      "autor": "Manoella Canaan",
+      "criacao": "Original, criada para este site",
+      "licenca": "CC BY 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credito": "Manoella Canaan",
+      "dimensoes": "1200x630",
+      "formato": "image/svg+xml",
+      "data": "2026-12-26"
+    },
+    {
+      "arquivo": "terapia-de-casal.svg",
+      "usada_em": "blog/terapia-de-casal-quando-procurar.html",
+      "titulo": "Duas formas que se aproximam e se conectam",
+      "descricao": "Duas formas próximas, ligadas por uma linha, representando a conexão do casal.",
+      "alt": "Duas formas que se aproximam e se conectam por uma linha, ilustrando a relação de casal",
+      "palavras_chave": ["terapia de casal", "relacionamento", "psicóloga Belém"],
+      "autor": "Manoella Canaan",
+      "criacao": "Original, criada para este site",
+      "licenca": "CC BY 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credito": "Manoella Canaan",
+      "dimensoes": "1200x630",
+      "formato": "image/svg+xml",
+      "data": "2026-12-26"
+    },
+    {
+      "arquivo": "terapia-individual.svg",
+      "usada_em": "blog/terapia-individual-o-que-esperar.html",
+      "titulo": "Espaço tranquilo com um arco de luz",
+      "descricao": "Arco de luz sobre fundo calmo, representando um espaço de cuidado individual.",
+      "alt": "Uma figura em espaço tranquilo, com um arco de luz, ilustrando o espaço da terapia individual",
+      "palavras_chave": ["terapia individual", "psicoterapia", "psicóloga Belém"],
+      "autor": "Manoella Canaan",
+      "criacao": "Original, criada para este site",
+      "licenca": "CC BY 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/4.0/",
+      "credito": "Manoella Canaan",
+      "dimensoes": "1200x630",
+      "formato": "image/svg+xml",
+      "data": "2026-12-26"
+    }
+  ]
+}

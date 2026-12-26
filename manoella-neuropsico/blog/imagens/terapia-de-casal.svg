@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">Duas formas que se aproximam e se conectam</title>
+  <desc id="d">Ilustração original: duas formas arredondadas em bege e marrom, uma próxima da outra, ligadas por uma linha, representando a conexão do casal.</desc>
+  <rect width="1200" height="630" fill="#E9D8C6"/>
+  <circle cx="470" cy="300" r="150" fill="#CDB49A" opacity=".85"/>
+  <circle cx="730" cy="300" r="150" fill="#8A6A52" opacity=".8"/>
+  <path d="M420 300 Q600 200 780 300" stroke="#FFFDFA" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <circle cx="600" cy="252" r="10" fill="#FFFDFA"/>
+  <text x="600" y="520" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#3A2E26">Conversar é o primeiro passo</text>
+</svg>

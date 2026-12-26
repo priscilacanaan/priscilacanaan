@@ -1,0 +1,60 @@
+/* Blog: estilos de artigos e listagem. Usa as cores e fontes do site principal. */
+.blog-main{padding:9rem 6vw 5rem}
+.blog-head{max-width:880px;margin:0 auto 3rem}
+.blog-head .kicker{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brown);margin-bottom:1rem}
+.blog-head h1{font-size:clamp(2.6rem,5.4vw,4.4rem);margin-bottom:1rem}
+.blog-head p{color:var(--mut);max-width:620px}
+
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;max-width:1180px;margin:0 auto}
+.post-card{background:var(--white);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(58,46,38,.06);transition:transform .45s var(--ease),box-shadow .45s}
+.post-card:hover{transform:translateY(-3px);box-shadow:0 24px 40px -28px rgba(58,46,38,.45)}
+.post-card img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;display:block;background:var(--nude)}
+.post-card .body{padding:1.5rem 1.6rem 1.8rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.post-card .cat{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brown)}
+.post-card h2{font-size:1.9rem;line-height:1.1}
+.post-card p{font-size:.98rem;color:var(--mut)}
+.post-card .meta{font-size:.82rem;color:var(--mut);margin-top:auto;padding-top:.6rem}
+@media(max-width:900px){.posts{grid-template-columns:1fr}}
+
+.article{max-width:760px;margin:0 auto}
+.article .crumbs{font-size:.85rem;color:var(--mut);margin-bottom:1.4rem}
+.article .crumbs a{color:var(--brown);border-bottom:1px solid var(--nude2)}
+.article h1{font-size:clamp(2.6rem,5.2vw,4.2rem);margin-bottom:1.2rem}
+.article .byline{font-size:.9rem;color:var(--mut);margin-bottom:2rem;padding-bottom:1.4rem;border-bottom:1px solid var(--nude)}
+.article .hero-img{width:100%;height:auto;border-radius:22px;margin-bottom:.6rem;display:block;aspect-ratio:1200/630;object-fit:cover;background:var(--nude)}
+.article figcaption{font-size:.8rem;color:var(--mut);margin-bottom:2.4rem}
+.article h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin:2.6rem 0 1rem}
+.article p{margin-bottom:1.1rem}
+.article ul{margin:0 0 1.3rem 1.2rem}
+.article li{margin-bottom:.45rem}
+.article a{color:var(--brown);border-bottom:1px solid var(--nude2)}
+
+.tldr{background:var(--white);border-left:3px solid var(--brown);border-radius:0 18px 18px 0;padding:1.4rem 1.6rem;margin:0 0 2.4rem}
+.tldr b{display:block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brown);margin-bottom:.5rem;font-weight:500}
+.tldr p{margin:0;font-size:1.02rem;color:var(--ink)}
+
+.faq-blog{margin-top:2.4rem}
+.faq-blog details{background:var(--white);border-radius:16px;padding:1.1rem 1.4rem;margin-bottom:.7rem}
+.faq-blog summary{cursor:pointer;font-family:var(--display);font-size:1.3rem;font-weight:500}
+.faq-blog details p{margin:.7rem 0 0}
+
+.sources{font-size:.9rem;color:var(--mut);margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid var(--nude)}
+.sources li{margin-bottom:.35rem}
+.disclaimer{font-size:.88rem;color:var(--mut);font-style:italic;margin-top:1.4rem}
+
+.cta-belem{background:var(--ink);color:var(--nude);border-radius:24px;padding:2.2rem 2.2rem;margin-top:3rem}
+.cta-belem h2{color:var(--white);margin:0 0 .6rem;font-size:2.2rem}
+.cta-belem p{color:var(--nude);margin-bottom:1.4rem}
+.cta-belem .btn{background:var(--white);color:var(--ink)}
+.cta-belem .btn::before{background:var(--brown)}
+
+.related{max-width:760px;margin:3.4rem auto 0}
+.related h2{font-size:2rem;margin-bottom:1rem}
+.related a{display:block;padding:.9rem 0;border-bottom:1px solid var(--nude);color:var(--ink)}
+.related a:hover{color:var(--brown)}
+
+.blog-nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:1.1rem 6vw;background:rgba(247,242,235,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(58,46,38,.08)}
+.blog-nav .logo{font-family:var(--display);font-size:1.6rem;font-weight:500}
+.blog-nav .logo em{font-weight:500;color:var(--brown)}
+.blog-nav a.back{font-size:.92rem;color:var(--ink)}
+.blog-nav a.back:hover{color:var(--brown)}
