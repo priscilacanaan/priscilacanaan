@@ -31,11 +31,8 @@ fs.forEach(b => b.addEventListener('click', () => {
 }));
 
 const secIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) document.querySelectorAll('.links a').forEach(a => a.classList.toggle('active', a.dataset.s === e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
-['servicos', 'portfolio', 'sobre', 'contato'].forEach(id => { const el = document.getElementById(id); if (el) secIO.observe(el); });
+['servicos', 'portfolio', 'sistemas', 'sobre', 'contato'].forEach(id => { const el = document.getElementById(id); if (el) secIO.observe(el); });
 
-const glow = document.querySelector('.glow');
-if (!reduce) addEventListener('mousemove', e => { glow.style.transform = `translate(${e.clientX}px,${e.clientY}px)`; });
-document.querySelectorAll('.svc').forEach(s => s.addEventListener('mousemove', e => { const r = s.getBoundingClientRect(); s.style.setProperty('--mx', (e.clientX - r.left) + 'px'); s.style.setProperty('--my', (e.clientY - r.top) + 'px'); }));
 
 document.getElementById('form').addEventListener('submit', e => { e.preventDefault(); e.target.classList.add('sent'); });
 

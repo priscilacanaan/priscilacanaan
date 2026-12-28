@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Inter:wght@400;500;700&display=swap");
 :root{
   --crust:#2B1A10;--crust2:#4A2C18;--cream:#FFF6E8;--dough:#F7E6C8;--wheat:#E9B04C;--oven:#D9481F;--acai:#4B1D3F;
   --display:"Caprasimo",Georgia,serif;--sans:"Bricolage Grotesque",system-ui,sans-serif;--ease:cubic-bezier(.2,.8,.2,1);
@@ -67,3 +68,18 @@ th:first-child{border-radius:10px 0 0 0}th:last-child{border-radius:0 10px 0 0}
 .foot a{color:var(--wheat);margin-left:1rem}
 @media print{.top,.toc,.progress,.foot,.btn-ck{display:none}.wrap{display:block}.doc section{opacity:1;transform:none}.hero{background:none;color:#000}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.doc section{opacity:1;transform:none}}
+
+/* marca Household AI: carvão, off-white, verde e serifa */
+:root{--crust:#181818;--crust2:#262626;--cream:#F0F0EE;--dough:#E5E5E1;--wheat:#18A078;--oven:#0F7558;--display:"Bodoni Moda",Georgia,serif;--sans:"Inter",system-ui,sans-serif}
+h1,h2,.logo,.toc b{font-variation-settings:"opsz" 32}
+.hero h1,.doc h2,.toc b,.logo{font-weight:500}
+.hero h1 em{font-style:italic;color:#18A078}
+.hero::after{display:none}
+.top{background:rgba(240,240,238,.94)}
+.logo b{font-weight:500}
+.back,.btn-ck{border-radius:2px;box-shadow:none;font-weight:500}
+.hero .tag,.switch a{border-radius:2px}
+.toc,.box{border-radius:4px}
+.toc a,.ph{border-radius:2px}
+.notice{background:var(--dough);border-radius:2px}
+.progress{height:2px}.progress span{background:#18A078}
