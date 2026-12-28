@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<meta name="theme-color" content="#0E0E12" />
+<meta name="theme-color" content="#0A0A0F" />
 <title>Household AI — Portfólio</title>
-<meta name="description" content="Household AI: portfólio de automações com IA, websites e produção de mídia." />
+<meta name="description" content="Household AI: portfólio de automações com IA, websites, sistemas e produção de mídia." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
@@ -14,11 +14,12 @@
 <body>
 <div class="progress" aria-hidden="true"><span></span></div>
 <div class="glow" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
 
 <header class="nav" id="nav">
-  <a href="#topo" class="logo"><img src="fotos/household-ai-logo-transparente.png" alt="Household AI" /></a>
+  <a href="#topo" class="logo" aria-label="Household AI"><img src="fotos/household-ai-logo-transparente.png" alt="Household AI" /></a>
   <nav class="links">
-    <a href="#servicos" data-s="servicos" data-i="n_serv">Serviços</a><a href="#portfolio" data-s="portfolio" data-i="n_port">Portfólio</a><a href="#sobre" data-s="sobre" data-i="n_sobre">Sobre</a><a href="#contato" data-s="contato" data-i="n_cont">Contato</a>
+    <a href="#servicos" data-s="servicos" data-i="n_serv">Serviços</a><a href="#portfolio" data-s="portfolio" data-i="n_port">Portfólio</a><a href="#sistemas" data-s="sistemas">Sistemas</a><a href="#sobre" data-s="sobre" data-i="n_sobre">Sobre</a><a href="#contato" data-s="contato" data-i="n_cont">Contato</a>
   </nav>
   <div class="nav-r">
     <div class="lang" role="group" aria-label="Idioma"><button data-lang="pt" class="is-on">PT</button><button data-lang="en">EN</button><button data-lang="es">ES</button></div>
@@ -28,17 +29,21 @@
 
 <main id="topo">
 
+<!-- HERO -->
 <section class="hero">
-  <p class="eyebrow reveal" data-i="eyebrow">Estúdio · IA · Web · Mídia</p>
-  <h1 class="title">
-    <span class="ln"><span data-i="t1">Soluções em</span></span>
-    <span class="ln"><span class="rot"><b class="on">Automations.</b><b>Websites.</b><b>Systems.</b><b>AI.</b><b>Media.</b></span></span>
-  </h1>
-  <p class="lead reveal" data-i="lead">Eu crio automações com inteligência artificial, sites que vendem e conteúdos que contam a sua história. Tudo pensado para o seu negócio funcionar melhor, todo dia.</p>
-  <div class="cta reveal">
-    <a href="#contato" class="btn"><span data-i="cta1">Quero um projeto</span> <span>→</span></a>
-    <a href="#portfolio" class="btn btn-line" data-i="cta2">Ver portfólio</a>
+  <div class="hero-copy">
+    <p class="eyebrow reveal" data-i="eyebrow">Estúdio · IA · Web · Mídia</p>
+    <h1 class="title">
+      <span class="ln"><span data-i="t1">Soluções em</span></span>
+      <span class="ln"><span class="rot"><b class="on">Automations.</b><b>Websites.</b><b>Systems.</b><b>AI.</b><b>Media.</b></span></span>
+    </h1>
+    <p class="lead reveal" data-i="lead">Eu crio automações com inteligência artificial, sites que vendem e conteúdos que contam a sua história. Tudo pensado para o seu negócio funcionar melhor, todo dia.</p>
+    <div class="cta reveal">
+      <a href="#contato" class="btn"><span data-i="cta1">Quero um projeto</span> <span>→</span></a>
+      <a href="#portfolio" class="btn btn-line" data-i="cta2">Ver portfólio</a>
+    </div>
   </div>
+
   <div class="morph" aria-hidden="true">
     <div class="morph-orb"></div>
     <div class="morph-stage">
@@ -46,6 +51,7 @@
       <div class="morph-bar"><span></span></div>
     </div>
   </div>
+
   <div class="scroll" aria-hidden="true"><span></span></div>
 </section>
 
@@ -63,6 +69,7 @@
   <div class="stat reveal"><b>100%</b><span data-i="s4">sites responsivos</span></div>
 </section>
 
+<!-- SERVIÇOS -->
 <section id="servicos" class="servicos">
   <div class="head reveal">
     <p class="kicker" data-i="k_serv">Serviços</p>
@@ -96,6 +103,7 @@
   </div>
 </section>
 
+<!-- PORTFÓLIO -->
 <section id="portfolio" class="portfolio">
   <div class="head reveal">
     <p class="kicker" data-i="k_port">Portfólio</p>
@@ -108,17 +116,18 @@
     <button class="f" data-f="midia" data-i="f_midia">Mídia</button>
   </div>
   <div class="grid">
-    <a class="card reveal" data-cat="web" href="https://raw.githack.com/priscilacanaan/priscilacanaan/bde5fc0c3132ec488d66cc3ff1132a554270ae3a/site-keuffer/index.html" target="_blank" rel="noopener">
+    <a class="card wide reveal" data-cat="web" href="https://raw.githack.com/priscilacanaan/priscilacanaan/bde5fc0c3132ec488d66cc3ff1132a554270ae3a/site-keuffer/index.html" target="_blank" rel="noopener">
       <div class="thumb"><picture><source media="(min-width:621px)" srcset="fotos/keuffer-wide.jpg" /><img src="fotos/keuffer.jpg" alt="Keuffer Music" loading="lazy" /></picture></div>
       <div class="info"><span class="tag">Website 3D · Loja de música</span><h3>Keuffer Music</h3><p>Loja de instrumentos em Belém com palco 3D: guitarra, violão, teclado e bateria que giram e tocam de verdade.</p></div>
+    </a>
+    
+    <a class="card reveal" data-cat="web" href="https://raw.githack.com/priscilacanaan/priscilacanaan/claude/focused-albattani-kp9gs3/turnberry-backbone/index.html" target="_blank" rel="noopener">
+      <div class="thumb"><img src="fotos/turnberry.jpg" alt="Backbone Business Services" loading="lazy" /></div>
+      <div class="info"><span class="tag" data-i="tg_turn">Website · Serviços</span><h3>Backbone Business Services</h3><p data-i="d_turn">Escritório de contabilidade e serviços em três idiomas, com contagem de prazos.</p></div>
     </a>
     <a class="card reveal" data-cat="web" href="https://raw.githack.com/priscilacanaan/priscilacanaan/2a657a7d81b106a9be0c79890aec97d0ac968fa7/pangostoso/index.html" target="_blank" rel="noopener">
       <div class="thumb"><img src="fotos/pangostoso.jpg" alt="PanGostoso" loading="lazy" /></div>
       <div class="info"><span class="tag" data-i="tg_pan">Website · Indústria</span><h3>PanGostoso</h3><p data-i="d_pan">Site de indústria de panificação em Belém, com forno animado e linha regional.</p></div>
-    </a>
-    <a class="card reveal" data-cat="web" href="https://raw.githack.com/priscilacanaan/priscilacanaan/claude/focused-albattani-kp9gs3/turnberry-backbone/index.html" target="_blank" rel="noopener">
-      <div class="thumb"><img src="fotos/turnberry.jpg" alt="Backbone Business Services" loading="lazy" /></div>
-      <div class="info"><span class="tag" data-i="tg_turn">Website · Serviços</span><h3>Backbone Business Services</h3><p data-i="d_turn">Escritório de contabilidade e serviços em três idiomas, com contagem de prazos.</p></div>
     </a>
     <a class="card reveal" data-cat="web" href="https://raw.githack.com/priscilacanaan/priscilacanaan/claude/focused-albattani-kp9gs3/bestfit-umarizal/index.html" target="_blank" rel="noopener">
       <div class="thumb"><img src="fotos/bestfit.jpg" alt="Best Fit Academia" loading="lazy" /></div>
@@ -147,6 +156,7 @@
   </div>
 </section>
 
+<!-- MAIS PROJETOS -->
 <section id="portfolio-2" class="portfolio portfolio-2">
   <div class="head reveal"><p class="kicker">Mais projetos</p><h2>Sites <em>e páginas.</em></h2></div>
   <div class="grid">
@@ -213,9 +223,10 @@
   <p class="note reveal" data-i="note">Os projetos estão em versão de apresentação. Os dados de contato e os textos de cada cliente são confirmados antes da publicação.</p>
 </section>
 
+<!-- SISTEMAS -->
 <section id="sistemas" class="sistemas">
-  <div class="head reveal"><p class="kicker">Sistemas e apps</p><h2>Ferramentas <em>que funcionam.</em></h2></div>
-  <div class="grid">
+  <div class="head reveal"><p class="kicker" data-i="k_mini">Sistemas e apps</p><h2 data-i="t_mini">Ferramentas <em>que funcionam.</em></h2></div>
+  <div class="grid apps">
     <a class="card reveal" data-cat="apps" href="https://raw.githack.com/priscilacanaan/priscilacanaan/e804e1e/sistema-psi/preview.html" target="_blank" rel="noopener">
       <div class="thumb thumb-ph"><span>Sistema Psi</span></div>
       <div class="info"><span class="tag">Sistema · Psicologia</span><h3>Sistema Psi</h3><p>Hub de pessoas para psicólogos: cadastro, agenda e histórico em um só lugar.</p></div>
@@ -225,29 +236,30 @@
       <div class="info"><span class="tag">App · Calculadora</span><h3>Calculadora de custos</h3><p>Calcule o custo de cada receita de cosméticos a partir dos ingredientes.</p></div>
     </a>
     <a class="card reveal" data-cat="apps" href="https://sites.google.com/view/discpro/in%C3%ADcio" target="_blank" rel="noopener">
-      <div class="thumb"><img src="fotos/apps/discpro.png" alt="DISC Pro" loading="lazy" /></div>
+      <div class="thumb thumb-ph"><span>DISC Pro</span></div>
       <div class="info"><span class="tag">Mini app · Perfil</span><h3>DISC Pro</h3><p>Perfil comportamental DISC.</p></div>
     </a>
     <a class="card reveal" data-cat="apps" href="https://sites.google.com/view/organization-360/in%C3%ADcio" target="_blank" rel="noopener">
-      <div class="thumb"><img src="fotos/apps/organization-360.png" alt="Organization 360" loading="lazy" /></div>
+      <div class="thumb thumb-ph"><span>Organization 360</span></div>
       <div class="info"><span class="tag">Mini app · Diagnóstico</span><h3>Organization 360</h3><p>Diagnóstico organizacional 360.</p></div>
     </a>
     <a class="card reveal" data-cat="apps" href="https://sites.google.com/view/d-lgpd-psi/in%C3%ADcio" target="_blank" rel="noopener">
-      <div class="thumb"><img src="fotos/apps/d-lgpd-psi.png" alt="D-LGPD Psi" loading="lazy" /></div>
+      <div class="thumb thumb-ph"><span>D-LGPD Psi</span></div>
       <div class="info"><span class="tag">Mini app · LGPD</span><h3>D-LGPD Psi</h3><p>LGPD para psicólogos.</p></div>
     </a>
     <a class="card reveal" data-cat="apps" href="https://sites.google.com/view/compreendendoseufilho/in%C3%ADcio" target="_blank" rel="noopener">
-      <div class="thumb"><img src="fotos/apps/compreendendoseufilho.png" alt="Compreendendo seu filho" loading="lazy" /></div>
+      <div class="thumb thumb-ph"><span>Compreendendo seu filho</span></div>
       <div class="info"><span class="tag">Mini app · Orientação</span><h3>Compreendendo seu filho</h3><p>Orientação para pais.</p></div>
     </a>
   </div>
 </section>
 
+<!-- SOBRE -->
 <section id="sobre" class="sobre">
   <div class="sobre-grid">
     <div class="reveal">
       <p class="kicker" data-i="k_sobre">Sobre</p>
-      <h2 data-i="t_sobre">Tecnologia com <em>cara humana.</em></h2>
+      <h2 class="statement" data-i="t_sobre">Tecnologia com <em>cara humana.</em></h2>
       <p data-i="p_sobre1">Trabalho com o que faz a diferença no dia a dia do seu negócio: automatizar o que é repetitivo, criar presença digital que converte e contar a sua história com qualidade.</p>
       <p data-i="p_sobre2">Cada projeto começa entendendo a rotina de quem usa. Só depois eu escolho a ferramenta.</p>
     </div>
@@ -257,14 +269,15 @@
   </div>
 </section>
 
+<!-- CONTATO -->
 <section id="contato" class="contato">
   <div class="contato-card reveal">
-    <div>
-      <p class="kicker light" data-i="k_cont">Contato</p>
+    <div class="contato-txt">
+      <p class="kicker" data-i="k_cont">Contato</p>
       <h2 data-i="t_cont">Vamos criar <em>algo juntas?</em></h2>
       <p data-i="p_cont">Conte sobre o seu projeto. Respondo para combinar uma conversa.</p>
       <ul class="info info-list">
-        <li><small data-i="l_mail">E-mail</small>[sisprila@gmail.com]</li>
+        <li><small data-i="l_mail">E-mail</small><span>[sisprila@gmail.com]</span></li>
         <li><small>Telefone</small><a href="tel:+5591981440648">(91) 98144-0648</a></li>
         <li><small>WhatsApp</small><a href="https://wa.me/5591981440648" target="_blank" rel="noopener">(91) 98144-0648</a></li>
       </ul>
